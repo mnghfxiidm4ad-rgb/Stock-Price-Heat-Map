@@ -1,0 +1,43 @@
+{
+  "market": "JP",
+  "date": "2026-11-27",
+  "indices": {
+    "primary": {
+      "name": "日経平均",
+      "close": "58,711.11",
+      "change": "+2.11%"
+    },
+    "secondary": {
+      "name": "TOPIX（ETF）",
+      "close": "401.40",
+      "change": "+1.72%"
+    },
+    "sub": {
+      "name": "ドル/円 (USD/JPY)",
+      "value": "159.28",
+      "change": "+0.07"
+    }
+  },
+  "top_sectors": [
+    "非鉄金属",
+    "医薬品"
+  ],
+  "bottom_sectors": [
+    "空運業",
+    "その他金融業"
+  ],
+  "news_bullets": [
+    "【今日のドル円】昨日の振り返りと今日のドル円相場見通し「日銀利上げ発言の円買い一巡後159円台回復、ブラックフライデーの薄商い警戒」 2026年11月27日。",
+    "日銀利上げでも円安地獄が終わらない…住宅ローンは苦しいのになぜ円は買われない？（ダイヤモンド・オンライン）。",
+    "三菱UFJFGなど銀行株が高い 12月の日銀利上げ観測で見直し買い。",
+    "日経平均は前日比+2.11%の58,711.11円で上昇して取引を終えた。"
+  ],
+  "source_urls": [
+    "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9vdUJ3LWVxRWVOVFFfMVktOFlJRXRzZjdUSU5ZaVhBNkJURG9DZzJuQVF1M3hlVGh6TFB4TDJSUWk3TkRKek4zMlgyQWZmQTlkMnkzZkpBT2wxQVZKSi1EMWg2cw?oc=5",
+    "https://news.google.com/rss/articles/CBMif0FVX3lxTE9qa1VodnA1cHVLemI3dmN0YUF2X24yNVNJUmpEaGVQNUswZWNIV0dkeEZVUGdwdEg1a2FNN2lJUXpyLTlwalBCTHk3M2tqcTJfVkFoaVNCdDZUQXdaVzl0SVQ4MHhsYXpMM2dKNVJiMTE4ZVhBUGdNNnRGV3dmWWs?oc=5",
+    "https://news.google.com/rss/articles/CBMibEFVX3lxTE84ODFyOVNfczVkU09BMVZKWkNnTkxza2hZazZzRDRzX181RXBab2lPdVRpWC12Ny1sYTV3RUpLb2ZLdjVQYXp6N21OZ0lzOGZ1RF9Qd2lxdnZmb3JJS093a1BUOHdWUzgtUmY1ZA?oc=5"
+  ],
+  "generated_at": "2026-11-30T19:51:48+00:00",
+  "mode": "daily",
+  "trading_day": true
+}
