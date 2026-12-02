@@ -1,0 +1,43 @@
+{
+  "market": "JP",
+  "date": "2026-12-01",
+  "indices": {
+    "primary": {
+      "name": "日経平均",
+      "close": "60,355.85",
+      "change": "+0.47%"
+    },
+    "secondary": {
+      "name": "TOPIX（ETF）",
+      "close": "411.00",
+      "change": "+0.76%"
+    },
+    "sub": {
+      "name": "ドル/円 (USD/JPY)",
+      "value": "159.61",
+      "change": "+0.05"
+    }
+  },
+  "top_sectors": [
+    "素材・化学",
+    "エネルギー資源"
+  ],
+  "bottom_sectors": [
+    "電機・精密",
+    "医薬品"
+  ],
+  "news_bullets": [
+    "債券市場サーベイ（2026年11月調査）。",
+    "【記者会見】植田総裁（名古屋、11月30日分）。",
+    "日銀当座預金増減要因と金融調節（11月実績）。",
+    "日経平均は前日比+0.47%の60,355.85円で上昇して取引を終えた。"
+  ],
+  "source_urls": [
+    "http://www.boj.or.jp/paym/bond/bond_list/bond2611.pdf",
+    "http://www.boj.or.jp/about/press/kaiken_2026/kk261201a.pdf",
+    "http://www.boj.or.jp/statistics/boj/fm/juqf/juqf11.xlsx"
+  ],
+  "generated_at": "2026-12-02T03:49:47+00:00",
+  "mode": "daily",
+  "trading_day": true
+}
