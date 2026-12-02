@@ -113,6 +113,7 @@ AGNCZ,AGNCZ,AGNC Investment Corp.,NASDAQ,NASDAQ
 AGNT,AGNT,"AGNT, Inc.",NASDAQ,NASDAQ
 AGPU,AGPU,Axe Compute Inc.,NASDAQ,NASDAQ
 AGRZ,AGRZ,Agroz Inc.,NASDAQ,NASDAQ
+AGXI,AGXI,"Ace Green Holdings, Inc.",NASDAQ,NASDAQ
 AGYS,AGYS,"Agilysys, Inc.",NASDAQ,NASDAQ
 AHCO,AHCO,AdaptHealth Corp.,NASDAQ,NASDAQ
 AHG,AHG,Akso Health Group,NASDAQ,NASDAQ
@@ -807,7 +808,6 @@ CRIS,CRIS,"Curis, Inc.",NASDAQ,NASDAQ
 CRMD,CRMD,CorMedix Inc.,NASDAQ,NASDAQ
 CRML,CRML,Critical Metals Corp.,NASDAQ,NASDAQ
 CRMN,CRMN,Skyline Builders Group Holding Limited,NASDAQ,NASDAQ
-CRMT,CRMT,"America's Car-Mart, Inc.",NASDAQ,NASDAQ
 CRNC,CRNC,Cerence Inc.,NASDAQ,NASDAQ
 CRNT,CRNT,Ceragon Networks Ltd.,NASDAQ,NASDAQ
 CRON,CRON,Cronos Group Inc.,NASDAQ,NASDAQ
@@ -963,7 +963,6 @@ DRVN,DRVN,Driven Brands Holdings Inc.,NASDAQ,NASDAQ
 DSAC,DSAC,Daedalus Special Acquisition Corp.,NASDAQ,NASDAQ
 DSC,DSC,DSC Holdings Ltd.,NASDAQ,NASDAQ
 DSGN,DSGN,"Design Therapeutics, Inc.",NASDAQ,NASDAQ
-DSGR,DSGR,"Distribution Solutions Group, Inc.",NASDAQ,NASDAQ
 DSGX,DSGX,The Descartes Systems Group Inc.,NASDAQ,NASDAQ
 DSP,DSP,Viant Technology Inc.,NASDAQ,NASDAQ
 DSWL,DSWL,"Deswell Industries, Inc.",NASDAQ,NASDAQ
@@ -2215,6 +2214,7 @@ NKLR,NKLR,Terra Innovatum Global N.V.,NASDAQ,NASDAQ
 NKSH,NKSH,"National Bankshares, Inc.",NASDAQ,NASDAQ
 NKTR,NKTR,Nektar Therapeutics,NASDAQ,NASDAQ
 NKTX,NKTX,"Nkarta, Inc.",NASDAQ,NASDAQ
+NLST,NLST,"Netlist, Inc.",NASDAQ,NASDAQ
 NMAD,NMAD,"Nomad Power Solutions, Inc.",NASDAQ,NASDAQ
 NMFC,NMFC,New Mountain Finance Corporation,NASDAQ,NASDAQ
 NMFCZ,NMFCZ,New Mountain Finance Corporation,NASDAQ,NASDAQ
@@ -2597,7 +2597,6 @@ PSHG,PSHG,Performance Shipping Inc.,NASDAQ,NASDAQ
 PSIG,PSIG,PS International Group Ltd.,NASDAQ,NASDAQ
 PSIX,PSIX,"Power Solutions International, Inc.",NASDAQ,NASDAQ
 PSMT,PSMT,"PriceSmart, Inc.",NASDAQ,NASDAQ
-PSNL,PSNL,"Personalis, Inc.",NASDAQ,NASDAQ
 PSNY,PSNY,Polestar Automotive Holding UK Limited,NASDAQ,NASDAQ
 PSNYW,PSNYW,Polestar Automotive Holding UK Limited,NASDAQ,NASDAQ
 PSQL,PSQL,Pasqal Holding SA,NASDAQ,NASDAQ
@@ -2661,6 +2660,7 @@ QVCG,QVCG,"QVC Group, Inc.",NASDAQ,NASDAQ
 QXL,QXL,Quantum X Labs Inc.,NASDAQ,NASDAQ
 RACC,RACC,Research Alliance Corporation III,NASDAQ,NASDAQ
 RACD,RACD,Research Alliance Corporation IV,NASDAQ,NASDAQ
+RACV,RACV,Research Alliance Corporation V,NASDAQ,NASDAQ
 RADX,RADX,Radiopharm Theranostics Limited,NASDAQ,NASDAQ
 RAIL,RAIL,"Freightcar America, Inc.",NASDAQ,NASDAQ
 RAIN,RAIN,"Rain Enhancement Technologies Holdco, Inc.",NASDAQ,NASDAQ
@@ -3617,7 +3617,6 @@ AEO,AEO,"American Eagle Outfitters, Inc.",NYSE,NYSE
 AEON,AEON,"AEON Biopharma, Inc.",NYSE American,NYSE American
 AER,AER,AerCap Holdings N.V.,NYSE,NYSE
 AERO,AERO,"Grupo Aeromexico, S.A.B. de C.V. American Deposi",NYSE,NYSE
-AES,AES,The AES Corporation,NYSE,NYSE
 AESI,AESI,Atlas Energy Solutions Inc.,NYSE,NYSE
 AEXA,AEXA,American Exceptionalism Acquisition Corp. A,NYSE,NYSE
 AFB,AFB,AllianceBernstein National Municipal Income Fund,NYSE,NYSE
@@ -5154,7 +5153,6 @@ NEXA,NEXA,Nexa Resources S.A. Common Shares,NYSE,NYSE
 NFG,NFG,National Fuel Gas Company,NYSE,NYSE
 NFGC,NFGC,New Found Gold Corp Common Shares,NYSE American,NYSE American
 NFJ,NFJ,"Virtus Dividend, Interest & Premium Strategy Fun",NYSE,NYSE
-NG,NG,Novagold Resources Inc.,NYSE American,NYSE American
 NGG,NGG,"National Grid Transco, PLC National Grid PLC (NE",NYSE,NYSE
 NGS,NGS,"Natural Gas Services Group, Inc.",NYSE,NYSE
 NGVC,NGVC,"Natural Grocers by Vitamin Cottage, Inc.",NYSE,NYSE
@@ -5334,7 +5332,6 @@ PBF,PBF,PBF Energy Inc.,NYSE,NYSE
 PBH,PBH,Prestige Consumer Healthcare Inc.,NYSE,NYSE
 PBI,PBI,Pitney Bowes Inc.,NYSE,NYSE
 PBR,PBR,Petroleo Brasileiro S.A. Petrobras ADS,NYSE,NYSE
-PBT,PBT,Permian Basin Royalty Trust,NYSE,NYSE
 PCF,PCF,High Income Securities Fund,NYSE,NYSE
 PCG,PCG,Pacific Gas & Electric Co.,NYSE,NYSE
 PCM,PCM,"PCM Fund, Inc.",NYSE,NYSE
@@ -5724,7 +5721,6 @@ SSB,SSB,SouthState Bank Corporation,NYSE,NYSE
 SSD,SSD,"Simpson Manufacturing Company, Inc.",NYSE,NYSE
 SSL,SSL,Sasol Ltd. American Depositary Shares,NYSE,NYSE
 SSMR,SSMR,Sunshine Silver Mining & Refining Company,NYSE,NYSE
-SST,SST,"System1, Inc.",NYSE,NYSE
 SSTK,SSTK,"Shutterstock, Inc.",NYSE,NYSE
 ST,ST,Sensata Technologies Holding plc,NYSE,NYSE
 STAG,STAG,"Stag Industrial, Inc.",NYSE,NYSE
