@@ -1,0 +1,48 @@
+{
+  "market": "US",
+  "date": "2026-12-01",
+  "indices": {
+    "primary": {
+      "name": "S&P 500",
+      "close": "7,404.20",
+      "change": "+0.81%"
+    },
+    "secondary": {
+      "name": "NASDAQ",
+      "close": "24,800.05",
+      "change": "+1.31%"
+    },
+    "tertiary": {
+      "name": "NYダウ",
+      "close": "50,935.33",
+      "change": "+0.22%"
+    },
+    "sub": {
+      "name": "米10年債利回り",
+      "value": "5.05%",
+      "change": "+0.13"
+    }
+  },
+  "top_sectors": [
+    "情報技術",
+    "資本財"
+  ],
+  "bottom_sectors": [
+    "ヘルスケア",
+    "生活必需品"
+  ],
+  "news_bullets": [
+    "海外メディアは「Dow, S&P 500, Nasdaq Futures Climb After November Rout, AI Stocks Face A Test As Huang Heads To Congress: BE, LULU, IBRX, RBRK Stocks In Focus」と伝えた。",
+    "海外メディアは「Stock Market Today: S&P 500, Nasdaq Jump as AI Rally Picks Up Steam; Nvidia, Anthropic Pace Tech Gains」と伝えた。",
+    "海外メディアは「S&P 500 bear market, AI defeats inflation? A fund manager's most 'outrageous' 2027 predictions」と伝えた。",
+    "S&P 500は前日比+0.81%の7,404.20で上昇して取引を終えた。"
+  ],
+  "source_urls": [
+    "https://news.google.com/rss/articles/CBMikwFBVV95cUxQVjFJbTlZNXNjeTB3aGUxa3RJUHE3cGlwMFgzUmFoUzFMa0Fra3Jzb3B3eExYYmU5VUpVTlNQdTZXaHRIVG14RTV2UlBvcUp3S0FvQW1UUjBqX3pIT19TaS02am9jZ3pIX2tLcmdrbFppWHhPS3ZqaW8zU3FJeDE3SEc0UzVqNFJWLUFQSVpFQWpQZ2c?oc=5",
+    "https://news.google.com/rss/articles/CBMikwFBVV95cUxOaS12NDM3N1NFT2xJQU9zUmMweXVyU2R0UVVpM1VxZGZCd3N3MTJodjRQMDQ1R21yMnJHS1dKTzRmTlBOV2szNkVqaDBILVNQajRNbEdadjNDV2dybkVrZXg0Vjd1UGFzT3NNSmY1dTdfYTdvY0NmN0tGWEloZjVVeGM1UEFZNUVYRmp4eTZYbHlkZW8?oc=5",
+    "https://news.google.com/rss/articles/CBMieEFVX3lxTE5QbzZ6SUdaWHlhUjdLelpkMmNXdXhKZS01X054cHNhNF85aFdYSW5wSF8tN3JkdG00ZHNUa09CdFRnR3hqUnY4T015OVZ0TUEzcjNrS0hTd1p5QmFuMnd0S25EbmVVMGp0djRIcnI2cGdWRzkwX3RCUtIBfkFVX3lxTE5sUXZQbmZZelZ1UkxuVnlaNDdxUkR5RS0yR0V6TWkzcElPOGZqZXRYaFdZaTJUaGQ1SVRHWHhDaXI3aDJZN1djRm1EbUl6ZTl2V2pMaUNZejJER2ZzNDlDTE9iOFZZSlFPd1FUUnNDeFk4Q3E0VDZuZEktRUJwQQ?oc=5"
+  ],
+  "generated_at": "2026-12-02T16:16:38+00:00",
+  "mode": "daily",
+  "trading_day": true
+}
