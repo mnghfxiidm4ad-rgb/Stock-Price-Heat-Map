@@ -1,0 +1,48 @@
+{
+  "market": "US",
+  "date": "2026-12-03",
+  "indices": {
+    "primary": {
+      "name": "S&P 500",
+      "close": "7,405.91",
+      "change": "+0.06%"
+    },
+    "secondary": {
+      "name": "NASDAQ",
+      "close": "24,773.02",
+      "change": "+0.34%"
+    },
+    "tertiary": {
+      "name": "NYダウ",
+      "close": "51,156.40",
+      "change": "-0.20%"
+    },
+    "sub": {
+      "name": "米10年債利回り",
+      "value": "5.08%",
+      "change": "-0.00"
+    }
+  },
+  "top_sectors": [
+    "情報技術",
+    "素材"
+  ],
+  "bottom_sectors": [
+    "コミュニケーション・サービス",
+    "エネルギー"
+  ],
+  "news_bullets": [
+    "海外メディアは「US Futures Retreat as Investors Await Nvidia Testimony and Salesforce Shares Drop 10%: Dow Jones, S&P, Nasdaq, Wall Street」と伝えた。",
+    "海外メディアは「Nasdaq Index and S&P500: Chips Lead Recovery as S&P Reclaims 200-Day Average」と伝えた。",
+    "海外メディアは「Stock Market Today: Dow Falls 275 Points, S&P 500 and Nasdaq Slip as Nvidia and Crypto Selloff Weigh」と伝えた。",
+    "S&P 500は前日比+0.06%の7,405.91で上昇して取引を終えた。"
+  ],
+  "source_urls": [
+    "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNMk1aRlZtMEluc2gzU0ZaTGFySDRkc1ktU2Y3eEd5eWdlenZBbjEwMlZRV2lqSlpISFllYmJLRWVubWw4N01mSFdiRUZVZzBKS3B0WW5JRXlrcUhOYVlQZ1lxTUQwQVR0dXNfR2cxMHowYnNjYnJ0ZXJuRjNGdzU1WnY4VzRDeHhuUUdF?oc=5",
+    "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQNnJiU1hDOWpHWnlSWVROaFJsSlZySmNzTVlzSGtYZ2dUclY3Y1ZDT2o5YWJQMFZway1hR3diZnNyNng4Q3o3R2w1ZFc4OWN0cUo4blEtWjR4c0pPZDVxZERaekNtWDNfT3dsNldNeDRaVGVvMmdZSkQzOWVwMjlwelZwZ0Q0cDh6SDVWU0E1cDdKLUZ5VG9BSklqSmgwNW9OVEFBQ18wMjBPdTdsVTQ5d3NGcFZuQldUNEJxbnY0WHMyZw?oc=5",
+    "https://news.google.com/rss/articles/CBMisgFBVV95cUxNSzFpZEZSRHBZUnRVUGNyQXMyNWQ5NFUtNFFQdmEzNnVoa0hadDhhMFlyajZwSDhhUHIzcGFQczBELVliNS1NSXVMUmVDY0Y3VzlnRXB5TDNGRnF2ZDJpbmlXY28wX294Z1IxMXgwSlFNZ0NTcDZpMmFwRFhjUVh2ZHloWG5QbVVPVlJ0QmY4RjNnUUxST2cwVFVSbmp6Qi14MndEcVlUV0RheVRhLS1sQ3hn?oc=5"
+  ],
+  "generated_at": "2026-12-03T21:02:44+00:00",
+  "mode": "daily",
+  "trading_day": true
+}
