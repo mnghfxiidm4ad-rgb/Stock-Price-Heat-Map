@@ -1,0 +1,48 @@
+{
+  "market": "US",
+  "date": "2026-12-02",
+  "indices": {
+    "primary": {
+      "name": "S&P 500",
+      "close": "7,401.26",
+      "change": "-0.04%"
+    },
+    "secondary": {
+      "name": "NASDAQ",
+      "close": "24,689.01",
+      "change": "-0.45%"
+    },
+    "tertiary": {
+      "name": "NYダウ",
+      "close": "51,257.32",
+      "change": "+0.63%"
+    },
+    "sub": {
+      "name": "米10年債利回り",
+      "value": "5.08%",
+      "change": "+0.02"
+    }
+  },
+  "top_sectors": [
+    "ヘルスケア",
+    "公益事業"
+  ],
+  "bottom_sectors": [
+    "情報技術",
+    "コミュニケーション・サービス"
+  ],
+  "news_bullets": [
+    "海外メディアは「Dow and S&P 500 Futures Advance as Semiconductor Weakness Pressures Nasdaq」と伝えた。",
+    "海外メディアは「S&P 500, Nasdaq open lower as AI rebound fizzles, Fed in focus」と伝えた。",
+    "海外メディアは「ADP Jobs Report Is Solid As Fed, Oil Worries Test S&P 500 Rally」と伝えた。",
+    "S&P 500は前日比-0.04%の7,401.26で下落して取引を終えた。"
+  ],
+  "source_urls": [
+    "https://news.google.com/rss/articles/CBMif0FVX3lxTE5nYXZFcDFub3JUcWtpSFc3VFBZTVBPZERaWnJxMkNnbkdvOGhGT040MS1adnVMMzE4RjJROEVQb1MyT3l2RUZYam5fd1dhdnJTUGJpcmhRTW9NaFBTeWp6SEZhUmdRYWpVZzF5X2NYTHFtNERLSlpWMEZZNElJUGc?oc=5",
+    "https://news.google.com/rss/articles/CBMicEFVX3lxTE5Yand5cWV6cXBCQXBzUk9NTFZZZHp5bm5aMHdiNkY5T0tENFl5dVpfell6d2Q4eENzcVJpTFBzeGN3N1J5ZEdRY1FKS285bkRwWjFtRTJrQ21GVG4yZlU4d2pzWnJhWldqVnJTSXBqNlk?oc=5",
+    "https://news.google.com/rss/articles/CBMijAFBVV95cUxQSHpBX2NUcy1rQ0lCYkJ2c1FOa0JsVEVvb09OMC0zeU9kRk5uSnJkQXg2NlhpUS0zbXJmbjJWOHc3RlBxb1ZjRS1JZGFUa2sxXzlmT1Zmb3VxWlNKRUpfWWZrdEV0dUhZb0xDMFN3U3d5WGFDVHNnSmlKNXhlSUp1V1RwRUtVa0FKa0pReQ?oc=5"
+  ],
+  "generated_at": "2026-12-03T20:36:38+00:00",
+  "mode": "daily",
+  "trading_day": true
+}
