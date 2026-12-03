@@ -1,0 +1,43 @@
+{
+  "market": "JP",
+  "date": "2026-12-03",
+  "indices": {
+    "primary": {
+      "name": "日経平均",
+      "close": "61,609.90",
+      "change": "+1.61%"
+    },
+    "secondary": {
+      "name": "TOPIX（ETF）",
+      "close": "418.80",
+      "change": "+1.68%"
+    },
+    "sub": {
+      "name": "ドル/円 (USD/JPY)",
+      "value": "160.82",
+      "change": "+0.11"
+    }
+  },
+  "top_sectors": [
+    "鉄鋼・非鉄",
+    "電機・精密"
+  ],
+  "bottom_sectors": [
+    "小売",
+    "情報通信・サービスその他"
+  ],
+  "news_bullets": [
+    "東証14時 日経平均堅調 1100円高 AI半導体株に買い。",
+    "【ドル円見通し】170円突破か反転か？日銀の追加利上げとAIバブル崩壊リスク、日米経済の行方を徹底討論 2026年12月3日。",
+    "マクセル[6810]：半導体製造工程用テープの生産能力を約2倍に拡大 2026年12月3日(適時開示) ：日経会社情報DIGITAL。",
+    "日経平均は前日比+1.61%の61,609.90円で上昇して取引を終えた。"
+  ],
+  "source_urls": [
+    "https://news.google.com/rss/articles/CBMibEFVX3lxTE5oS3o5RGp6cDBPWFNmczhJRnEydDI1eERad3V6VkVXN3JVWUY2eUNMY1pRZ1RBR0JhZ0tMNFJVcjQ4azRtYW9iaTVnSy1zQmlCTTdaUFM5ZlY5dTNnWXJVbEFzeGhRdkFjWW5UWA?oc=5",
+    "https://news.google.com/rss/articles/CBMiY0FVX3lxTE52MlE3ajdlSW0yVnJGV1E0YnpkZTRudURhdmhFOXZyQ0JScnJLbXhmZVdSTUNaSkUzLW96ZTlybVBzdWJRM2Q2TTVEbzRkOGhCb0FFdTlYUWhEcUYtZ095SExGSQ?oc=5",
+    "https://news.google.com/rss/articles/CBMiakFVX3lxTE5CTlhGMFRlSVRyQ3pPTE1qSVZUelVYNHBmZmxYZE5FVGtuZXc0cDVnN09SQmRaOGI3TEJsNmZCR3ZpVUFrMWtpQ09yS21rRy1zeFZ0U1NWUkR4blJoUVYtM3Z4cTF1Nmg5b1E?oc=5"
+  ],
+  "generated_at": "2026-12-03T08:32:50+00:00",
+  "mode": "daily",
+  "trading_day": true
+}
