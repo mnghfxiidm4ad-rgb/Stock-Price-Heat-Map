@@ -1026,6 +1026,7 @@ ELMT,ELMT,The Elmet Group Co.,NASDAQ,NASDAQ
 ELOG,ELOG,Eastern International Ltd.,NASDAQ,NASDAQ
 ELOX,ELOX,"Eloxx Pharmaceuticals, Inc.",NASDAQ,NASDAQ
 ELPW,ELPW,Elong Power Holding Limited,NASDAQ,NASDAQ
+ELRY,ELRY,"Elroy Air, Inc.",NASDAQ,NASDAQ
 ELTK,ELTK,Eltek Ltd.,NASDAQ,NASDAQ
 ELTX,ELTX,"Elicio Therapeutics, Inc.",NASDAQ,NASDAQ
 ELUT,ELUT,"Elutia, Inc.",NASDAQ,NASDAQ
@@ -1662,7 +1663,6 @@ IPVV,IPVV,"InterPrivate Investment Partners V, Inc.",NASDAQ,NASDAQ
 IPW,IPW,iPower Inc.,NASDAQ,NASDAQ
 IPWR,IPWR,Ideal Power Inc.,NASDAQ,NASDAQ
 IPX,IPX,IperionX Limited,NASDAQ,NASDAQ
-IPXG,IPXG,Inection Point Acquisition Corp. VII,NASDAQ,NASDAQ
 IQ,IQ,"iQIYI, Inc.",NASDAQ,NASDAQ
 IQMX,IQMX,IQM Quantum Computers Oyj,NASDAQ,NASDAQ
 IQST,IQST,iQSTEL Inc.,NASDAQ,NASDAQ
@@ -2933,7 +2933,6 @@ SLBT,SLBT,SL Science Holding Limited,NASDAQ,NASDAQ
 SLDB,SLDB,Solid Biosciences Inc.,NASDAQ,NASDAQ
 SLDE,SLDE,"Slide Insurance Holdings, Inc.",NASDAQ,NASDAQ
 SLDP,SLDP,"Solid Power, Inc.",NASDAQ,NASDAQ
-SLE,SLE,"Super League Enterprise, Inc.",NASDAQ,NASDAQ
 SLGB,SLGB,Smart Logistics Global Limited,NASDAQ,NASDAQ
 SLGL,SLGL,Sol-Gel Technologies Ltd.,NASDAQ,NASDAQ
 SLM,SLM,SLM Corporation,NASDAQ,NASDAQ
@@ -3061,6 +3060,7 @@ SUJA,SUJA,"Suja Life, Inc.",NASDAQ,NASDAQ
 SUMA,SUMA,SUMA Acquisition Corporation,NASDAQ,NASDAQ
 SUNE,SUNE,"SUNation Energy, Inc.",NASDAQ,NASDAQ
 SUNS,SUNS,"Sunrise Realty Trust, Inc.",NASDAQ,NASDAQ
+SUPA,SUPA,"Superplanet, Inc.",NASDAQ,NASDAQ
 SUPN,SUPN,"Supernus, Inc.",NASDAQ,NASDAQ
 SUPX,SUPX,SuperX AI Technology Limited,NASDAQ,NASDAQ
 SURG,SURG,"SurgePays, Inc.",NASDAQ,NASDAQ
@@ -3125,7 +3125,6 @@ TDUP,TDUP,ThredUp Inc.,NASDAQ,NASDAQ
 TDWD,TDWD,Tailwind 2.0 Acquisition Corp.,NASDAQ,NASDAQ
 TEAD,TEAD,Teads Holding Co.,NASDAQ,NASDAQ
 TEAM,TEAM,Atlassian Corporation,NASDAQ,NASDAQ
-TECH,TECH,Bio-Techne Corp,NASDAQ,NASDAQ
 TECX,TECX,"Tectonic Therapeutic, Inc.",NASDAQ,NASDAQ
 TELA,TELA,"TELA Bio, Inc.",NASDAQ,NASDAQ
 TELO,TELO,"Telomir Pharmaceuticals, Inc.",NASDAQ,NASDAQ
@@ -3910,13 +3909,12 @@ BMNP,BMNP,"BitMine Immersion Technologies, Inc. 9.5% Series",NYSE,NYSE
 BMNR,BMNR,"BitMine Immersion Technologies, Inc.",NYSE,NYSE
 BMO,BMO,Bank Of Montreal,NYSE,NYSE
 BMY,BMY,Bristol-Myers Squibb Company,NYSE,NYSE
-BN,BN,Brookfield Corporation,NYSE,NYSE
+BN,BN,Brookfield Corporation Ltd.,NYSE,NYSE
 BNED,BNED,"Barnes & Noble Education, Inc",NYSE,NYSE
 BNH,BNH,Brookfield Finance Inc. 4.625% Subordinated Note,NYSE,NYSE
 BNJ,BNJ,Brookfield Finance Inc. 4.50% Perpetual Subordin,NYSE,NYSE
 BNL,BNL,"Broadstone Net Lease, Inc.",NYSE,NYSE
 BNS,BNS,Bank Nova Scotia Halifax Pfd 3,NYSE,NYSE
-BNT,BNT,Brookfield Wealth Solutions Ltd.,NYSE,NYSE
 BNY,BNY,The Bank of New York Mellon Corporation,NYSE,NYSE
 BOBS,BOBS,"Bob's Discount Furniture, Inc.",NYSE,NYSE
 BOC,BOC,Boston Omaha Corporation,NYSE,NYSE
@@ -5153,6 +5151,7 @@ NEXA,NEXA,Nexa Resources S.A. Common Shares,NYSE,NYSE
 NFG,NFG,National Fuel Gas Company,NYSE,NYSE
 NFGC,NFGC,New Found Gold Corp Common Shares,NYSE American,NYSE American
 NFJ,NFJ,"Virtus Dividend, Interest & Premium Strategy Fun",NYSE,NYSE
+NG,NG,NovaGold Corp Voting,NYSE,NYSE
 NGG,NGG,"National Grid Transco, PLC National Grid PLC (NE",NYSE,NYSE
 NGS,NGS,"Natural Gas Services Group, Inc.",NYSE,NYSE
 NGVC,NGVC,"Natural Grocers by Vitamin Cottage, Inc.",NYSE,NYSE
@@ -5230,7 +5229,7 @@ NUVB,NUVB,Nuvation Bio Inc.,NYSE,NYSE
 NUW,NUW,Nuveen AMT-Free Municipal Value Fund,NYSE,NYSE
 NVA,NVA,Nova Minerals Corp,NYSE American,NYSE American
 NVG,NVG,Nuveen AMT-Free Municipal Credit Income Fund,NYSE,NYSE
-NVGS,NVGS,Navigator Holdings Ltd. Ordinary Shares (Marshal,NYSE,NYSE
+NVGS,NVGS,Navigator Gas plc,NYSE,NYSE
 NVO,NVO,Novo Nordisk A/S,NYSE,NYSE
 NVR,NVR,"NVR, Inc.",NYSE,NYSE
 NVRI,NVRI,Enviri Corporation,NYSE,NYSE
@@ -5332,6 +5331,7 @@ PBF,PBF,PBF Energy Inc.,NYSE,NYSE
 PBH,PBH,Prestige Consumer Healthcare Inc.,NYSE,NYSE
 PBI,PBI,Pitney Bowes Inc.,NYSE,NYSE
 PBR,PBR,Petroleo Brasileiro S.A. Petrobras ADS,NYSE,NYSE
+PBT,PBT,"PBT Land and Minerals, Inc.",NYSE,NYSE
 PCF,PCF,High Income Securities Fund,NYSE,NYSE
 PCG,PCG,Pacific Gas & Electric Co.,NYSE,NYSE
 PCM,PCM,"PCM Fund, Inc.",NYSE,NYSE
