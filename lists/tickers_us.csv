@@ -610,7 +610,6 @@ CCD,CCD,Calamos Dynamic Convertible & Income Fund,NASDAQ,NASDAQ
 CCEC,CCEC,Capital Clean Energy Carriers Corp.,NASDAQ,NASDAQ
 CCEP,CCEP,Coca-Cola Europacific Partners plc,NASDAQ,NASDAQ
 CCG,CCG,Cheche Group Inc.,NASDAQ,NASDAQ
-CCHH,CCHH,CCH Holdings Ltd,NASDAQ,NASDAQ
 CCII,CCII,Cohen Circle Acquisition Corp. II,NASDAQ,NASDAQ
 CCLD,CCLD,"CareCloud, Inc.",NASDAQ,NASDAQ
 CCNE,CCNE,CNB Financial Corporation,NASDAQ,NASDAQ
@@ -1013,7 +1012,7 @@ EGBN,EGBN,"Eagle Bancorp, Inc.",NASDAQ,NASDAQ
 EGHA,EGHA,EGH Acquisition Corp.,NASDAQ,NASDAQ
 EGHT,EGHT,8x8 Inc,NASDAQ,NASDAQ
 EH,EH,EHang Holdings Limited,NASDAQ,NASDAQ
-EHGO,EHGO,Eshallgo Inc.,NASDAQ,NASDAQ
+EHGO,EHGO,Eshallgo International Inc,NASDAQ,NASDAQ
 EHLD,EHLD,Euroholdings Ltd.,NASDAQ,NASDAQ
 EHTH,EHTH,"eHealth, Inc.",NASDAQ,NASDAQ
 EIKN,EIKN,"Eikon Therapeutics, Inc.",NASDAQ,NASDAQ
@@ -1146,6 +1145,7 @@ FDMM,FDMM,Freedom Metals Acquisition Corp.,NASDAQ,NASDAQ
 FDMT,FDMT,"4D Molecular Therapeutics, Inc.",NASDAQ,NASDAQ
 FDSB,FDSB,"Fifth District Bancorp, Inc.",NASDAQ,NASDAQ
 FDUS,FDUS,Fidus Investment Corporation,NASDAQ,NASDAQ
+FDVS,FDVS,Foodverse Holding Limited,NASDAQ,NASDAQ
 FEAM,FEAM,"5E Advanced Materials, Inc.",NASDAQ,NASDAQ
 FEBO,FEBO,Fenbo Holdings Limited,NASDAQ,NASDAQ
 FEIM,FEIM,"Frequency Electronics, Inc.",NASDAQ,NASDAQ
@@ -2421,7 +2421,6 @@ OXLCL,OXLCL,Oxford Lane Capital Corp.,NASDAQ,NASDAQ
 OXLCM,OXLCM,Oxford Lane Capital Corp.,NASDAQ,NASDAQ
 OXLCN,OXLCN,Oxford Lane Capital Corp.,NASDAQ,NASDAQ
 OXLCO,OXLCO,Oxford Lane Capital Corp.,NASDAQ,NASDAQ
-OXLCZ,OXLCZ,Oxford Lane Capital Corp.,NASDAQ,NASDAQ
 OXSQ,OXSQ,Oxford Square Capital Corp.,NASDAQ,NASDAQ
 OXSQG,OXSQG,Oxford Square Capital Corp.,NASDAQ,NASDAQ
 OXSQH,OXSQH,Oxford Square Capital Corp.,NASDAQ,NASDAQ
@@ -4599,7 +4598,6 @@ GPGI,GPGI,"GPGI, Inc.",NYSE,NYSE
 GPI,GPI,"Group 1 Automotive, Inc.",NYSE,NYSE
 GPJA,GPJA,Georgia Power Company Series 2017A 5.00% Junior ,NYSE,NYSE
 GPK,GPK,Graphic Packaging Holding Company,NYSE,NYSE
-GPMT,GPMT,Granite Point Mortgage Trust Inc.,NYSE,NYSE
 GPN,GPN,Global Payments Inc.,NYSE,NYSE
 GPOR,GPOR,Gulfport Energy Corporation Common Shares,NYSE,NYSE
 GPRK,GPRK,Geopark Ltd Common Shares,NYSE,NYSE
@@ -5218,6 +5216,7 @@ NSP,NSP,"Insperity, Inc.",NYSE,NYSE
 NSRX,NSRX,Nasus Pharma Ltd.,NYSE American,NYSE American
 NSTR,NSTR,"NorthStar Earth & Space Enterprises, Inc. Common",NYSE American,NYSE American
 NTB,NTB,Bank of N.T. Butterfield & Son Limited (The) Vot,NYSE,NYSE
+NTH,NTH,"Nth Cycle Holdings, Inc.",NYSE,NYSE
 NTIP,NTIP,"Network-1 Technologies, Inc.",NYSE American,NYSE American
 NTR,NTR,Nutrien Ltd. Common Shares,NYSE,NYSE
 NTST,NTST,NetSTREIT Corp.,NYSE,NYSE
@@ -5636,7 +5635,6 @@ SIG,SIG,Signet Jewelers Limited Common Shares,NYSE,NYSE
 SII,SII,Sprott Inc. Common Shares,NYSE,NYSE
 SIM,SIM,"Grupo Simec, S.A.B. de C.V. American Depositary ",NYSE American,NYSE American
 SIND,SIND,Sinda Ltd.,NYSE,NYSE
-SITC,SITC,SITE Centers Corp.,NYSE,NYSE
 SITE,SITE,"SiteOne Landscape Supply, Inc.",NYSE,NYSE
 SJM,SJM,The J.M. Smucker Company,NYSE,NYSE
 SJT,SJT,San Juan Basin Royalty Trust,NYSE,NYSE
