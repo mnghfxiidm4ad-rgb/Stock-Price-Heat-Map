@@ -1,0 +1,48 @@
+{
+  "market": "US",
+  "date": "2026-12-04",
+  "indices": {
+    "primary": {
+      "name": "S&P 500",
+      "close": "7,297.07",
+      "change": "-1.47%"
+    },
+    "secondary": {
+      "name": "NASDAQ",
+      "close": "24,186.78",
+      "change": "-2.37%"
+    },
+    "tertiary": {
+      "name": "NYダウ",
+      "close": "50,760.79",
+      "change": "-0.77%"
+    },
+    "sub": {
+      "name": "米10年債利回り",
+      "value": "5.02%",
+      "change": "-0.05"
+    }
+  },
+  "top_sectors": [
+    "ヘルスケア",
+    "不動産"
+  ],
+  "bottom_sectors": [
+    "情報技術",
+    "資本財"
+  ],
+  "news_bullets": [
+    "海外メディアは「Stock Market Today: Dow, S&P 500, Nasdaq 100 Futures Trade Mixed as November Nonfarm Payrolls Miss Estima」と伝えた。",
+    "海外メディアは「Stock market today: Dow, S&P 500, Nasdaq sink as AI sell-off deepens, bitcoin falls below $50K」と伝えた。",
+    "海外メディアは「S&P 500 Today: NVIDIA Getting Hit By OpenAI Miss, Washington Scrutiny」と伝えた。",
+    "S&P 500は前日比-1.47%の7,297.07で下落して取引を終えた。"
+  ],
+  "source_urls": [
+    "https://news.google.com/rss/articles/CBMipAJBVV95cUxPcnl4akJ4eHZ4VXRNQ05wRHE0amdVbG8yTjROVjhNcUdhdUk5QXllcm1OR2FBRnA1cHNxbE1IT0tTTmJIeXY1RHI0WGtTQi03RTY2N1doRDZGV01BZ2hSYkd2SlpRR0hkRHhNekxrTXg5WUxNeFBpQzZPb1ZIOVk3OEF0a2lNQmVTYzVqRC1MQlo3QU9DSXVwQnRqeXJ1eV8zdzVMR2NOXzlqYzk1dzZPdHh1VXo0R3lKQ3A1QTJsN3ZrakZrYWtVM2JnZHJ0UjJVSkNUdGdCZFFNejA4UnR3ZHRFMDNTTkg1ZFBIcnlYWkpTcEV6azY1TE91ZFhqdHNZRjcydEY3aEtycWdUVXlZTXpXLVgydGl3Q0pJeUtTTUxKUTVJ?oc=5",
+    "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-november-jobs-report-140951828.html",
+    "https://news.google.com/rss/articles/CBMilgFBVV95cUxOamFBX2xXREgzX0hRNEdzdFRoMTN3eTZIRi03bHhBMVF2R09yMmNROWp1OFd2SDNmOUFJQTcycXREaThvZDA1WTd6NXY3OUZKeTNabHR1SWQzVVFwVmlXX3BEUHlWMlJMUURHZG5VekR6dUpya3BMOXlBS2Y4SXh3SUlEOFRPVE5IYzBxemgtV19jbXlycGc?oc=5"
+  ],
+  "generated_at": "2026-12-05T02:32:39+00:00",
+  "mode": "daily",
+  "trading_day": true
+}
