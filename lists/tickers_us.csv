@@ -3638,7 +3638,6 @@ AGRO,AGRO,Adecoagro S.A. Common Shares,NYSE,NYSE
 AGX,AGX,"Argan, Inc.",NYSE,NYSE
 AHR,AHR,"American Healthcare REIT, Inc.",NYSE,NYSE
 AHRT,AHRT,"AH Realty Trust, Inc.",NYSE,NYSE
-AHT,AHT,Ashford Hospitality Trust Inc,NYSE,NYSE
 AI,AI,"C3.ai, Inc.",NYSE,NYSE
 AIB,AIB,AIB Data Centers Inc.,NYSE American,NYSE American
 AIG,AIG,"American International Group, Inc. New",NYSE,NYSE
@@ -4809,7 +4808,7 @@ JEF,JEF,Jefferies Financial Group Inc.,NYSE,NYSE
 JELD,JELD,"JELD-WEN Holding, Inc.",NYSE,NYSE
 JENA,JENA,Jena Acquisition Corporation II,NYSE,NYSE
 JFR,JFR,Nuveen Floating Rate Income Fund,NYSE,NYSE
-JGH,JGH,Nuveen Global High Income Fund Common Shares of ,NYSE,NYSE
+JGH,JGH,Nuveen Global Credit Income Fund Common Shares o,NYSE,NYSE
 JHI,JHI,John Hancock Investors Trust,NYSE,NYSE
 JHS,JHS,John Hancock Income Securities Trust,NYSE,NYSE
 JHX,JHX,James Hardie Industries plc.,NYSE,NYSE
@@ -5116,12 +5115,11 @@ MXF,MXF,"Mexico Fund, Inc. (The)",NYSE,NYSE
 MYE,MYE,"Myers Industries, Inc.",NYSE,NYSE
 MYI,MYI,"Blackrock MuniYield Quality Fund III, Inc",NYSE,NYSE
 MYN,MYN,"Blackrock MuniYield New York Quality Fund, Inc.C",NYSE,NYSE
-MYND,MYND,"Mynd.ai, Inc. American Depositary Shares",NYSE American,NYSE American
 MYO,MYO,Myomo Inc.,NYSE American,NYSE American
 MZYX,MZYX,MOZAYYX Acquisition Corp.,NYSE,NYSE
 NABL,NABL,"N-able, Inc.",NYSE,NYSE
 NAC,NAC,Nuveen California Quality Municipal Income Fund,NYSE,NYSE
-NAD,NAD,Nuveen Quality Municipal Income Fund,NYSE,NYSE
+NAD,NAD,Nuveen Municipal Income Fund Shares of Beneficia,NYSE,NYSE
 NAK,NAK,"Northern Dynasty Minerals, Ltd.",NYSE American,NYSE American
 NAT,NAT,Nordic American Tankers Limited,NYSE,NYSE
 NATL,NATL,NCR Atleos Corporation,NYSE,NYSE
@@ -5139,7 +5137,7 @@ NCV,NCV,Virtus Convertible & Income Fund Common Shares o,NYSE,NYSE
 NCZ,NCZ,Virtus Convertible & Income Fund II Common Share,NYSE,NYSE
 NDMO,NDMO,Nuveen Dynamic Municipal Opportunities Fund Comm,NYSE,NYSE
 NE,NE,Noble Corporation plc A,NYSE,NYSE
-NEA,NEA,Nuveen AMT-Free Quality Municipal Income Fund Co,NYSE,NYSE
+NEA,NEA,Nuveen AMT-Free Municipal Income Fund Common Sha,NYSE,NYSE
 NEE,NEE,"NextEra Energy, Inc.",NYSE,NYSE
 NEM,NEM,Newmont Corporation,NYSE,NYSE
 NET,NET,"Cloudflare, Inc.",NYSE,NYSE
@@ -5174,7 +5172,7 @@ NMAI,NMAI,Nuveen Multi-Asset Income Fund Common Shares of ,NYSE,NYSE
 NMAX,NMAX,"Newsmax, Inc.",NYSE,NYSE
 NMCO,NMCO,Nuveen Municipal Credit Opportunities Fund Commo,NYSE,NYSE
 NMG,NMG,Nouveau Monde Graphite Inc. Common Shares,NYSE,NYSE
-NMI,NMI,"Nuveen Municipal Income Fund, Inc.",NYSE,NYSE
+NMI,NMI,"Nuveen Municipal High Income Fund, Inc.",NYSE,NYSE
 NML,NML,Neuberger Energy Infrastructure and Income Fund ,NYSE American,NYSE American
 NMR,NMR,Nomura Holdings Inc ADR American Depositary Shar,NYSE,NYSE
 NMS,NMS,Nuveen Minnesota Quality Municipal Income Fund,NYSE,NYSE
@@ -5194,7 +5192,7 @@ NOV,NOV,NOV Inc.,NYSE,NYSE
 NOW,NOW,"ServiceNow, Inc.",NYSE,NYSE
 NP,NP,Neptune Insurance Holdings Inc.,NYSE,NYSE
 NPB,NPB,"Northpointe Bancshares, Inc.",NYSE,NYSE
-NPCT,NPCT,Nuveen Core Plus Impact Fund Common Shares of Be,NYSE,NYSE
+NPCT,NPCT,Nuveen Credit and Impact Bond Fund Common Shares,NYSE,NYSE
 NPFD,NPFD,Nuveen Variable Rate Preferred & Income Fund Com,NYSE,NYSE
 NPK,NPK,"National Presto Industries, Inc.",NYSE,NYSE
 NPKI,NPKI,NPK International Inc.,NYSE,NYSE
