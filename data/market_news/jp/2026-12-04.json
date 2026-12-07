@@ -1,0 +1,43 @@
+{
+  "market": "JP",
+  "date": "2026-12-04",
+  "indices": {
+    "primary": {
+      "name": "日経平均",
+      "close": "59,944.73",
+      "change": "-2.70%"
+    },
+    "secondary": {
+      "name": "TOPIX（ETF）",
+      "close": "411.20",
+      "change": "-1.81%"
+    },
+    "sub": {
+      "name": "ドル/円 (USD/JPY)",
+      "value": "160.93",
+      "change": "+0.36"
+    }
+  },
+  "top_sectors": [
+    "非鉄金属",
+    "ガラス・土石製品"
+  ],
+  "bottom_sectors": [
+    "空運業",
+    "小売業"
+  ],
+  "news_bullets": [
+    "【FX】12/4 ドル円161円再トライ！米雇用統計で円安加速か？ ｜為替市場ニュースの振り返り、今日の見通し。",
+    "日経平均終値1665円安、6万円割れ 「OpenAI苦戦」で半導体売り。",
+    "東証寄り付き 日経平均は続伸、一時300円高 キオクシアなど高い。",
+    "日経平均は前日比-2.70%の59,944.73円で下落して取引を終えた。"
+  ],
+  "source_urls": [
+    "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5TQnRnZ3BTMmp2WVJCTVlvY25KUE9wTkV2dGlOOUZra042bjFobUpPTFNWODI5TUJmVFhqLTJGRnRZWERkUC1FcVZoaDZESFlDak1GQ05mVFdNaVc0LVZrWU9OTQ?oc=5",
+    "https://news.google.com/rss/articles/CBMibEFVX3lxTFBXMGRNQ1ExSFhYenNsc2ttXzlDWFl4cTFLRk03SFVmSGl2NVNMaUZ6V0lkTGxmOHNYZ3l1QUM3REw5SnZMUnM0di1DUlVKUlRjNHdReTdWVm9HeWFRS1BPSkVlVHFrSDlhNzBlbw?oc=5",
+    "https://news.google.com/rss/articles/CBMibEFVX3lxTFBkOWlOV0UtNkd4OHR0VUd3bEhhRjR3bDVqSldBdUVIOUI2dnhUUzZwMndZbUpIUzZndjNudTh0TDdOS0U0RlRSUmc1VDZUeE1YY1loWTJiVWQ3ZWQ1eGQzTWJkVDNrZ01TR2NLWA?oc=5"
+  ],
+  "generated_at": "2026-12-07T20:24:43+00:00",
+  "mode": "daily",
+  "trading_day": true
+}
