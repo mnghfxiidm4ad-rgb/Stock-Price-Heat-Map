@@ -93,7 +93,6 @@ AETR,AETR,Aetherion Technologies Inc.,NASDAQ,NASDAQ
 AEVA,AEVA,"Aeva Technologies, Inc.",NASDAQ,NASDAQ
 AEYE,AEYE,"AudioEye, Inc.",NASDAQ,NASDAQ
 AFCG,AFCG,Advanced Flower Capital Inc.,NASDAQ,NASDAQ
-AFJK,AFJK,"Aimei Health Technology Co., Ltd",NASDAQ,NASDAQ
 AFRI,AFRI,Forafric Global PLC,NASDAQ,NASDAQ
 AFRM,AFRM,"Affirm Holdings, Inc.",NASDAQ,NASDAQ
 AFYA,AFYA,Afya Limited,NASDAQ,NASDAQ
@@ -416,7 +415,6 @@ BELFB,BELFB,Bel Fuse Inc.,NASDAQ,NASDAQ
 BENF,BENF,Beneficient,NASDAQ,NASDAQ
 BETR,BETR,Better Home & Finance Holding Company,NASDAQ,NASDAQ
 BFC,BFC,Bank First Corporation,NASDAQ,NASDAQ
-BFLR,BFLR,"BlueFlare, Inc.",NASDAQ,NASDAQ
 BFRG,BFRG,"Bullfrog AI Holdings, Inc.",NASDAQ,NASDAQ
 BFRI,BFRI,Biofrontera Inc.,NASDAQ,NASDAQ
 BFST,BFST,"Business First Bancshares, Inc.",NASDAQ,NASDAQ
@@ -1253,7 +1251,6 @@ FTEK,FTEK,"Fuel Tech, Inc.",NASDAQ,NASDAQ
 FTFT,FTFT,Future FinTech Group Inc.,NASDAQ,NASDAQ
 FTH,FTH,"Faeth Therapeutics, Inc.",NASDAQ,NASDAQ
 FTHA,FTHA,Forefront Tech Holdings Acquisition Corp,NASDAQ,NASDAQ
-FTHM,FTHM,Fathom Holdings Inc.,NASDAQ,NASDAQ
 FTLF,FTLF,"FitLife Brands, Inc.",NASDAQ,NASDAQ
 FTNT,FTNT,"Fortinet, Inc.",NASDAQ,NASDAQ
 FTRE,FTRE,Fortrea Holdings Inc.,NASDAQ,NASDAQ
@@ -1701,7 +1698,6 @@ JAKK,JAKK,"JAKKS Pacific, Inc.",NASDAQ,NASDAQ
 JANX,JANX,"Janux Therapeutics, Inc.",NASDAQ,NASDAQ
 JATT,JATT,JATT II Acquisition Corp,NASDAQ,NASDAQ
 JAZZ,JAZZ,Jazz Pharmaceuticals plc,NASDAQ,NASDAQ
-JBDI,JBDI,JBDI Holdings Limited,NASDAQ,NASDAQ
 JBHT,JBHT,"J.B. Hunt Transport Services, Inc.",NASDAQ,NASDAQ
 JBIO,JBIO,"Jade Biosciences, Inc.",NASDAQ,NASDAQ
 JBLU,JBLU,JetBlue Airways Corporation,NASDAQ,NASDAQ
@@ -2354,8 +2350,8 @@ OMCL,OMCL,"Omnicell, Inc.",NASDAQ,NASDAQ
 OMDA,OMDA,"Omada Health, Inc.",NASDAQ,NASDAQ
 OMER,OMER,Omeros Corporation,NASDAQ,NASDAQ
 OMEX,OMEX,"Odyssey Marine Exploration, Inc.",NASDAQ,NASDAQ
-OMH,OMH,Ohmyhome Limited,NASDAQ,NASDAQ
 OMSE,OMSE,OMS Energy Technologies Inc.,NASDAQ,NASDAQ
+OMSW,OMSW,Ohmyswift Limited,NASDAQ,NASDAQ
 ON,ON,ON Semiconductor Corporation,NASDAQ,NASDAQ
 ONB,ONB,Old National Bancorp,NASDAQ,NASDAQ
 ONBPO,ONBPO,Old National Bancorp,NASDAQ,NASDAQ
@@ -3133,7 +3129,6 @@ TENX,TENX,"Tenax Therapeutics, Inc.",NASDAQ,NASDAQ
 TER,TER,"Teradyne, Inc.",NASDAQ,NASDAQ
 TFSL,TFSL,TFS Financial Corporation,NASDAQ,NASDAQ
 TGHL,TGHL,The GrowHub Limited,NASDAQ,NASDAQ
-TGL,TGL,Treasure Global Inc.,NASDAQ,NASDAQ
 TGTX,TGTX,"TG Therapeutics, Inc.",NASDAQ,NASDAQ
 TH,TH,Target Hospitality Corp.,NASDAQ,NASDAQ
 THCH,THCH,TH International Limited,NASDAQ,NASDAQ
@@ -3220,6 +3215,7 @@ TSAT,TSAT,Telesat Corporation,NASDAQ,NASDAQ
 TSBK,TSBK,"Timberland Bancorp, Inc.",NASDAQ,NASDAQ
 TSCO,TSCO,Tractor Supply Company,NASDAQ,NASDAQ
 TSEM,TSEM,Tower Semiconductor Ltd.,NASDAQ,NASDAQ
+TSGB,TSGB,Treasure Global Inc.,NASDAQ,NASDAQ
 TSHA,TSHA,"Taysha Gene Therapies, Inc.",NASDAQ,NASDAQ
 TSLA,TSLA,"Tesla, Inc.",NASDAQ,NASDAQ
 TSSI,TSSI,"TSS, Inc.",NASDAQ,NASDAQ
@@ -3568,6 +3564,7 @@ ZURA,ZURA,Zura Bio Limited,NASDAQ,NASDAQ
 ZVRA,ZVRA,"Zevra Therapeutics, Inc.",NASDAQ,NASDAQ
 ZYBT,ZYBT,Zhengye Biotechnology Holding Limited,NASDAQ,NASDAQ
 ZYME,ZYME,Zymeworks Inc.,NASDAQ,NASDAQ
+ZYMX,ZYMX,JBDI Holdings Limited,NASDAQ,NASDAQ
 ZYN,ZYN,PTL LTD,NASDAQ,NASDAQ
 A,A,"Agilent Technologies, Inc.",NYSE,NYSE
 AA,AA,Alcoa Corporation,NYSE,NYSE
@@ -5115,6 +5112,7 @@ MXF,MXF,"Mexico Fund, Inc. (The)",NYSE,NYSE
 MYE,MYE,"Myers Industries, Inc.",NYSE,NYSE
 MYI,MYI,"Blackrock MuniYield Quality Fund III, Inc",NYSE,NYSE
 MYN,MYN,"Blackrock MuniYield New York Quality Fund, Inc.C",NYSE,NYSE
+MYND,MYND,"Mynd.ai, Inc. American Depositary Shares, each r",NYSE American,NYSE American
 MYO,MYO,Myomo Inc.,NYSE American,NYSE American
 MZYX,MZYX,MOZAYYX Acquisition Corp.,NYSE,NYSE
 NABL,NABL,"N-able, Inc.",NYSE,NYSE
@@ -5656,6 +5654,7 @@ SM,SM,SM Energy Company,NYSE,NYSE
 SMA,SMA,"SmartStop Self Storage REIT, Inc.",NYSE,NYSE
 SMBK,SMBK,"SmartFinancial, Inc.",NYSE,NYSE
 SMC,SMC,Summit Midstream Corporation,NYSE,NYSE
+SMDS,SMDS,"DS Smith plc American Depositary Shares, each re",NYSE,NYSE
 SMFG,SMFG,Sumitomo Mitsui Financial Group Inc Unsponsored ,NYSE,NYSE
 SMG,SMG,Scotts Miracle-Gro Company (The),NYSE,NYSE
 SMHI,SMHI,SEACOR Marine Holdings Inc.,NYSE,NYSE
