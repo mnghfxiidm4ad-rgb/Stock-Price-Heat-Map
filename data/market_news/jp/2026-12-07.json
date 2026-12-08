@@ -1,0 +1,43 @@
+{
+  "market": "JP",
+  "date": "2026-12-07",
+  "indices": {
+    "primary": {
+      "name": "日経平均",
+      "close": "59,623.36",
+      "change": "-0.54%"
+    },
+    "secondary": {
+      "name": "TOPIX（ETF）",
+      "close": "409.20",
+      "change": "-0.49%"
+    },
+    "sub": {
+      "name": "ドル/円 (USD/JPY)",
+      "value": "160.74",
+      "change": "-0.19"
+    }
+  },
+  "top_sectors": [
+    "空運業",
+    "鉄鋼"
+  ],
+  "bottom_sectors": [
+    "医薬品",
+    "銀行業"
+  ],
+  "news_bullets": [
+    "【独自】日銀、1.5％に今月利上げへ 物価抑制、37年ぶり年3回（共同通信）。",
+    "東証寄り付き 日経平均は反発で始まる キオクシア急伸が投機筋の買い誘う。",
+    "東証前引け 日経平均は小幅続落 朝高後下げる、短期売買が交錯。",
+    "日経平均は前日比-0.54%の59,623.36円で下落して取引を終えた。"
+  ],
+  "source_urls": [
+    "https://news.google.com/rss/articles/CBMif0FVX3lxTE4xdVl5YTJzOEVBQTNJMk9YcW9sdk1DbFFobmswcVFzWlhVNlhhZUFiVWszbmNyaTFocEhxTzNiTGVZMmNtcVRfb2hqLXY3RDdJZ05ZMTh4ZERkNnBMN0d3Si15dVFodTJtZzNvODZXVHVaR0JOSlVuN2dtQ1R2LU0?oc=5",
+    "https://news.google.com/rss/articles/CBMibEFVX3lxTE5RZDkxcDRCamJmeXVRU0tvVHR0ano0RUU0bFItVGJkMXhhdm5ZMzF0OXVGbjUybW1JTzBWeEs1S21PZ0tUbUc1enJIRkxtWGNDTlhjZjRrYmU4RnBwWmJzeTdSZDZSY2V1NXdieA?oc=5",
+    "https://news.google.com/rss/articles/CBMibEFVX3lxTE1IR2tzYjYyNUtxRzdSUDVCRlo3MUhXX0ZydTNUMm40UGNhQUFERWtQY01IMy1RQzZlWS1jT2ROR1dZNXA4Q2NUOTVZcHNMY1RlcWx4cjhEeS1MbXZfQ3NmVUhFWEhmalpEemd4ag?oc=5"
+  ],
+  "generated_at": "2026-12-08T19:14:15+00:00",
+  "mode": "daily",
+  "trading_day": true
+}
