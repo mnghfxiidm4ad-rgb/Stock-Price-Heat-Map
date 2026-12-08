@@ -1,0 +1,47 @@
+{
+  "market": "US",
+  "date": "2026-12-07",
+  "indices": {
+    "primary": {
+      "name": "S&P 500",
+      "close": "7,222.54",
+      "change": "-1.02%"
+    },
+    "secondary": {
+      "name": "NASDAQ",
+      "close": "23,826.04",
+      "change": "-1.49%"
+    },
+    "tertiary": {
+      "name": "NYダウ",
+      "close": "50,420.61",
+      "change": "-0.67%"
+    },
+    "sub": {
+      "name": "米10年債利回り",
+      "value": "5.00%",
+      "change": "-0.02"
+    }
+  },
+  "top_sectors": [
+    "コミュニケーション・サービス"
+  ],
+  "bottom_sectors": [
+    "情報技術",
+    "資本財"
+  ],
+  "news_bullets": [
+    "海外メディアは「Stock Market Today: S&P 500, Nasdaq 100, Dow Futures Slip as Investors Await Chip Earnings, Fed Decision」と伝えた。",
+    "海外メディアは「Dow, S&P 500 Futures, Nasdaq Futures Slip As Fed Rate Decision, 23-Hour Trading Launch, Nvidia Fallout Set Week’s Agenda: MSTR, GLXY, IONQ, USO In Focus」と伝えた。",
+    "海外メディアは「Wall Street Futures Fall Sharply as Tesla and Nvidia Decline Ahead of Federal Reserve Rate Decision: Dow Jones, S&P, Nasdaq」と伝えた。",
+    "S&P 500は前日比-1.02%の7,222.54で下落して取引を終えた。"
+  ],
+  "source_urls": [
+    "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQNC1rSzlNVVFwZHh5MGpnRkZYeWs4Qm02aHltZlBwdkc1cXJLOU93Z2NhMk1aWmg1SThmdTBjVDVEM1RCMXdKaFhNZ2UtbnZHWWVrdXcwREtjdTRYbnRqY19ZQ0NTRV9yeWR3UVZVX2ZUMkl2TnIwTlFWREg2MjI5cklhUXdPWHJNb3Q2N295VW9IeVZhYmlPZTdZa011ZXlfZnNzRVVySnhTNmVBSkRTNjNpMmZqZmZZd2dMWkc2RnMzeS1HZkNWS0dLNnFTaFpGc1pN?oc=5",
+    "https://news.google.com/rss/articles/CBMikwFBVV95cUxOVi1OcThlNmwyNEU1Z0dobUFnUUs1TGNYV1hKa0wtTFEyRUkwSkVVSnZkS2Z3RnVNWUlpREk2ZXUyUEVVSlF6SkFoWV9DZVlYWnNEaGRNRXozWERsdWI2UlNLM1BUNG1KUTkxMHFwSGFMd3d2RFRyTVhyMFJlMmF4TGxnNHQwNklrTl9QLUtYbExlZG8?oc=5",
+    "https://news.google.com/rss/articles/CBMingFBVV95cUxQdjN5MWhaeVJ0cDg1N2xlWkJOUThvTHZYbWVGSUE3REpTN2ZCUnE3Rm9weG9Hd3ltcG9rdGNpQmxpZWZ6QnRXNXFPTXgzMGQwemhFd3pqNXhUOHlLY2QyVzczTHY2ejFsZDNwVHhkLURQOEtWY05QWHZNeUdZMG13bEhmWGlkYjZQcTJ2UnMyeVotM3A0cGpwWDA1X2Nsdw?oc=5"
+  ],
+  "generated_at": "2026-12-08T06:47:53+00:00",
+  "mode": "daily",
+  "trading_day": true
+}
