@@ -1,0 +1,48 @@
+{
+  "market": "US",
+  "date": "2026-12-08",
+  "indices": {
+    "primary": {
+      "name": "S&P 500",
+      "close": "7,257.08",
+      "change": "+0.48%"
+    },
+    "secondary": {
+      "name": "NASDAQ",
+      "close": "24,026.11",
+      "change": "+0.84%"
+    },
+    "tertiary": {
+      "name": "NYダウ",
+      "close": "50,738.80",
+      "change": "+0.63%"
+    },
+    "sub": {
+      "name": "米10年債利回り",
+      "value": "5.00%",
+      "change": "+0.00"
+    }
+  },
+  "top_sectors": [
+    "コミュニケーション・サービス",
+    "情報技術"
+  ],
+  "bottom_sectors": [
+    "素材",
+    "公益事業"
+  ],
+  "news_bullets": [
+    "海外メディアは「S&P 500 Gains Ahead of Fed Meeting as Hyperscalers Rally Amid Nvidia Turmoil」と伝えた。",
+    "海外メディアは「Stock Market Today: Dow, S&P 500, Nasdaq Futures Climb as Chip Stocks Claw Back Losses」と伝えた。",
+    "海外メディアは「S&P 500, Nasdaq End Lower, Pulled Down By Weakness In Nvidia, Tesla — NVDA, TSLA, SPCX, MSFT In Focus」と伝えた。",
+    "S&P 500は前日比+0.48%の7,257.08で上昇して取引を終えた。"
+  ],
+  "source_urls": [
+    "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1sU3JfUVcxc2hHVUxVNVpnV3ZSbmtrQkxHc0RLT1ZyUDdSZ2VZRU1Hdl84dFF4cnZ6UVUtRGxuVmJVX09RdVlGQUY0Z01USng2Z0JXUnNTSzRnMVljRlJLQ2JB?oc=5",
+    "https://news.google.com/rss/articles/CBMivAFBVV95cUxQV2lab1FJaUdRSmFTaGFVTW1wc21Qd2lJU1lRN2lFRkwwTGhwdzlHYm9SSmFpRGc2UWh3M25Xbmx0WWNBeFA5dGttMWxnaHFKNndadWw0VU5ST0g2WHFTMXE5QnpwdHNzN2NWV21uYjE5T2FFVjhHd3FMWHl4LWZBTi1zNk92UUpmekx5QWtkdHNOa3MzY1dtQUZwWWJqcWFIRWFmT292RHlBaE5UeDJvZjNoalFvLVZRMy1yUw?oc=5",
+    "https://news.google.com/rss/articles/CBMikAFBVV95cUxQbWZReTZCWHJqanZxU1IxZlZENGVxd283cGtBaHJRR1NzUW1tTjBWSHBqeV82U1BwVlpWbWJzU1Vra2xlYVVlSllEZkdmbVpTekVKR09OV0hfQTd4WXg5TVdFM29BOGJwSmtRT2twc29EVU5SZzhCOTJ2SHJzenB6Z0ZOVm5BeENPa0VpRHBRSEc?oc=5"
+  ],
+  "generated_at": "2026-12-09T04:55:01+00:00",
+  "mode": "daily",
+  "trading_day": true
+}
