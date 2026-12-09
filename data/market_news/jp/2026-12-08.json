@@ -1,0 +1,43 @@
+{
+  "market": "JP",
+  "date": "2026-12-08",
+  "indices": {
+    "primary": {
+      "name": "日経平均",
+      "close": "60,012.33",
+      "change": "+0.65%"
+    },
+    "secondary": {
+      "name": "TOPIX（ETF）",
+      "close": "409.60",
+      "change": "+0.10%"
+    },
+    "sub": {
+      "name": "ドル/円 (USD/JPY)",
+      "value": "160.33",
+      "change": "-0.41"
+    }
+  },
+  "top_sectors": [
+    "証券、商品先物取引業",
+    "銀行業"
+  ],
+  "bottom_sectors": [
+    "医薬品",
+    "空運業"
+  ],
+  "news_bullets": [
+    "日経平均、続落で始まる 一時1000円安 米株安が重荷。",
+    "NYダウ、3日続落し340ドル安 AI・半導体関連株に売り。",
+    "日経平均前引け 続落 266円安の5万9357円。",
+    "日経平均は前日比+0.65%の60,012.33円で上昇して取引を終えた。"
+  ],
+  "source_urls": [
+    "https://news.google.com/rss/articles/CBMibEFVX3lxTE14TFhSM01OOG9MdFlFSlBrR3J0NEQtejRsMG1tYVVUTHhYUjRRaVhpd0ZSMWJTaUxxRnRiNlhSS2R5c3pDeGtLdF9pREV3VDl1TTA1QmRXUUhobXdkal9fSGpueWxZRmN6Ync0Rg?oc=5",
+    "https://news.google.com/rss/articles/CBMibEFVX3lxTE5RUlBSeXNNU2FadzB1S0JUQ0RTVUQwUjcxZzlENk43VF9hakpPSndmX0dwM0I4LUU3WmN0QWEzVnJVb2xxazNHLWVnVkxLbnlrSFpCREhZZUNpd2p4em5Ib0hZbFhXdkRYT2UtTA?oc=5",
+    "https://news.google.com/rss/articles/CBMibEFVX3lxTE1pRVdiMDVVOW1RYjhLUnQ3cFRvX1dFeVRGeDlyVVQyRlNOcXlYTnZSdmpGdlpISlBaU3BDUS1vVm5oSjYzUHJaenptYUNncTJuR3NDbVlzV2c2T1pQeDhjR2NhS2FWeXdXVzVwMQ?oc=5"
+  ],
+  "generated_at": "2026-12-09T21:55:58+00:00",
+  "mode": "daily",
+  "trading_day": true
+}
