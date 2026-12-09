@@ -284,7 +284,6 @@ ASMB,ASMB,"Assembly Biosciences, Inc.",NASDAQ,NASDAQ
 ASML,ASML,ASML Holding N.V.,NASDAQ,NASDAQ
 ASND,ASND,Ascendis Pharma A/S,NASDAQ,NASDAQ
 ASO,ASO,"Academy Sports and Outdoors, Inc.",NASDAQ,NASDAQ
-ASPC,ASPC,A SPAC III Acquisition Corp.,NASDAQ,NASDAQ
 ASPE,ASPE,"Aspen Neuroscience, Inc.",NASDAQ,NASDAQ
 ASPI,ASPI,ASP Isotopes Inc.,NASDAQ,NASDAQ
 ASPS,ASPS,Altisource Portfolio Solutions S.A.,NASDAQ,NASDAQ
@@ -454,7 +453,7 @@ BLKB,BLKB,"Blackbaud, Inc.",NASDAQ,NASDAQ
 BLLN,BLLN,"BillionToOne, Inc.",NASDAQ,NASDAQ
 BLMN,BLMN,"Bloomin' Brands, Inc.",NASDAQ,NASDAQ
 BLNE,BLNE,"Beeline Holdings, Inc.",NASDAQ,NASDAQ
-BLNK,BLNK,Blink Charging Co.,NASDAQ,NASDAQ
+BLNK,BLNK,Blink Energy Co.,NASDAQ,NASDAQ
 BLRK,BLRK,Bluerock Acquisition Corp.,NASDAQ,NASDAQ
 BLRX,BLRX,BioLineRx Ltd.,NASDAQ,NASDAQ
 BLSM,BLSM,"BlossomHill Therapeutics, Inc.",NASDAQ,NASDAQ
@@ -1696,7 +1695,6 @@ JACK,JACK,Jack In The Box Inc.,NASDAQ,NASDAQ
 JAGX,JAGX,"Jaguar Health, Inc.",NASDAQ,NASDAQ
 JAKK,JAKK,"JAKKS Pacific, Inc.",NASDAQ,NASDAQ
 JANX,JANX,"Janux Therapeutics, Inc.",NASDAQ,NASDAQ
-JATT,JATT,JATT II Acquisition Corp,NASDAQ,NASDAQ
 JAZZ,JAZZ,Jazz Pharmaceuticals plc,NASDAQ,NASDAQ
 JBHT,JBHT,"J.B. Hunt Transport Services, Inc.",NASDAQ,NASDAQ
 JBIO,JBIO,"Jade Biosciences, Inc.",NASDAQ,NASDAQ
@@ -1801,7 +1799,6 @@ KYMR,KYMR,"Kymera Therapeutics, Inc.",NASDAQ,NASDAQ
 KYNB,KYNB,"Kyntra Bio, Inc.",NASDAQ,NASDAQ
 KYTX,KYTX,"Kyverna Therapeutics, Inc.",NASDAQ,NASDAQ
 KZIA,KZIA,Kazia Therapeutics Limited,NASDAQ,NASDAQ
-LAB,LAB,Standard BioTools Inc.,NASDAQ,NASDAQ
 LABT,LABT,Lakewood-Amedex Biotherapeutics Inc.,NASDAQ,NASDAQ
 LAES,LAES,SEALSQ Corp,NASDAQ,NASDAQ
 LAFA,LAFA,LaFayette Acquisition Corp.,NASDAQ,NASDAQ
@@ -2732,6 +2729,7 @@ RILYT,RILYT,"BRC Group Holdings, Inc.",NASDAQ,NASDAQ
 RILYZ,RILYZ,"BRC Group Holdings, Inc.",NASDAQ,NASDAQ
 RIME,RIME,"Algorhythm Holdings, Inc.",NASDAQ,NASDAQ
 RIOT,RIOT,"Riot Platforms, Inc.",NASDAQ,NASDAQ
+RITR,RITR,Reitar Logtech Holdings Limited,NASDAQ,NASDAQ
 RIVN,RIVN,"Rivian Automotive, Inc.",NASDAQ,NASDAQ
 RJET,RJET,Republic Airways Holdings Inc.,NASDAQ,NASDAQ
 RKDA,RKDA,"Arcadia Biosciences, Inc.",NASDAQ,NASDAQ
@@ -3194,6 +3192,7 @@ TRGS,TRGS,TRG Latin America Acquisitions Corp.,NASDAQ,NASDAQ
 TRI,TRI,Thomson Reuters Corp,NASDAQ,NASDAQ
 TRIB,TRIB,Trinity Biotech plc,NASDAQ,NASDAQ
 TRIP,TRIP,"TripAdvisor, Inc.",NASDAQ,NASDAQ
+TRLN,TRLN,"Treeline Biosciences, Inc.",NASDAQ,NASDAQ
 TRMB,TRMB,Trimble Inc.,NASDAQ,NASDAQ
 TRMD,TRMD,TORM plc,NASDAQ,NASDAQ
 TRMK,TRMK,Trustmark Corporation,NASDAQ,NASDAQ
