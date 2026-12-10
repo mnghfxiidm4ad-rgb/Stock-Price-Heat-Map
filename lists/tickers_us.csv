@@ -222,6 +222,7 @@ ANPA,ANPA,Rich Sparkle Holdings Limited,NASDAQ,NASDAQ
 ANT,ANT,"Anthropic, PBC",NASDAQ,NASDAQ
 ANTA,ANTA,Antalpha Platform Holding Company,NASDAQ,NASDAQ
 ANTX,ANTX,"AN2 Therapeutics, Inc.",NASDAQ,NASDAQ
+AOMC,AOMC,American Ocean Minerals Corporation,NASDAQ,NASDAQ
 AOSL,AOSL,Alpha and Omega Semiconductor Limited,NASDAQ,NASDAQ
 AOUT,AOUT,"American Outdoor Brands, Inc.",NASDAQ,NASDAQ
 APA,APA,APA Corporation,NASDAQ,NASDAQ
@@ -424,6 +425,7 @@ BGL,BGL,Blue Gold Limited,NASDAQ,NASDAQ
 BGLC,BGLC,BioNexus Gene Lab Corp,NASDAQ,NASDAQ
 BGM,BGM,BGM Group Ltd.,NASDAQ,NASDAQ
 BGMS,BGMS,"Bio Green Med Solution, Inc.",NASDAQ,NASDAQ
+BHAI,BHAI,BHAV Acquisition Corp II,NASDAQ,NASDAQ
 BHAV,BHAV,BHAV Acquisition Corp,NASDAQ,NASDAQ
 BHRB,BHRB,Burke & Herbert Financial Services Corp.,NASDAQ,NASDAQ
 BHST,BHST,BioHarvest Sciences Inc.,NASDAQ,NASDAQ
@@ -2133,6 +2135,7 @@ MYX,MYX,Maywood Acquisition Corp. 2,NASDAQ,NASDAQ
 MZTI,MZTI,The Marzetti Company,NASDAQ,NASDAQ
 nan,NAN,Nano Labs Ltd,NASDAQ,NASDAQ
 NAAS,NAAS,NaaS Technology Inc.,NASDAQ,NASDAQ
+NACB,NACB,"National Capital Bancorp, Inc.",NASDAQ,NASDAQ
 NAGE,NAGE,"Niagen Bioscience, Inc.",NASDAQ,NASDAQ
 NAII,NAII,"Natural Alternatives International, Inc.",NASDAQ,NASDAQ
 NAKA,NAKA,Nakamoto Inc.,NASDAQ,NASDAQ
@@ -2346,7 +2349,6 @@ OMAB,OMAB,Grupo Aeroportuario del Centro Norte S.A.B. de C,NASDAQ,NASDAQ
 OMCL,OMCL,"Omnicell, Inc.",NASDAQ,NASDAQ
 OMDA,OMDA,"Omada Health, Inc.",NASDAQ,NASDAQ
 OMER,OMER,Omeros Corporation,NASDAQ,NASDAQ
-OMEX,OMEX,"Odyssey Marine Exploration, Inc.",NASDAQ,NASDAQ
 OMSE,OMSE,OMS Energy Technologies Inc.,NASDAQ,NASDAQ
 OMSW,OMSW,Ohmyswift Limited,NASDAQ,NASDAQ
 ON,ON,ON Semiconductor Corporation,NASDAQ,NASDAQ
@@ -2768,7 +2770,6 @@ ROST,ROST,"Ross Stores, Inc.",NASDAQ,NASDAQ
 RPAY,RPAY,Repay Holdings Corporation,NASDAQ,NASDAQ
 RPD,RPD,"Rapid7, Inc.",NASDAQ,NASDAQ
 RPGL,RPGL,Republic Power Group Limited,NASDAQ,NASDAQ
-RPID,RPID,"Rapid Micro Biosystems, Inc.",NASDAQ,NASDAQ
 RPRX,RPRX,Royalty Pharma plc,NASDAQ,NASDAQ
 RR,RR,Richtech Robotics Inc.,NASDAQ,NASDAQ
 RRBI,RRBI,"Red River Bancshares, Inc.",NASDAQ,NASDAQ
@@ -3126,7 +3127,6 @@ TENB,TENB,"Tenable Holdings, Inc.",NASDAQ,NASDAQ
 TENX,TENX,"Tenax Therapeutics, Inc.",NASDAQ,NASDAQ
 TER,TER,"Teradyne, Inc.",NASDAQ,NASDAQ
 TFSL,TFSL,TFS Financial Corporation,NASDAQ,NASDAQ
-TGHL,TGHL,The GrowHub Limited,NASDAQ,NASDAQ
 TGTX,TGTX,"TG Therapeutics, Inc.",NASDAQ,NASDAQ
 TH,TH,Target Hospitality Corp.,NASDAQ,NASDAQ
 THCH,THCH,TH International Limited,NASDAQ,NASDAQ
@@ -3154,6 +3154,7 @@ TLRY,TLRY,"Tilray Brands, Inc.",NASDAQ,NASDAQ
 TLS,TLS,Telos Corporation,NASDAQ,NASDAQ
 TLSA,TLSA,Tiziana Life Sciences Ltd,NASDAQ,NASDAQ
 TLSI,TLSI,"TriSalus Life Sciences, Inc.",NASDAQ,NASDAQ
+TLWR,TLWR,Talawar Tx Inc.,NASDAQ,NASDAQ
 TLX,TLX,Telix Pharmaceuticals Limited,NASDAQ,NASDAQ
 TMC,TMC,TMC the metals company Inc.,NASDAQ,NASDAQ
 TMCI,TMCI,"Treace Medical Concepts, Inc.",NASDAQ,NASDAQ
