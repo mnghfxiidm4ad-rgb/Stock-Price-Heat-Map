@@ -1,0 +1,48 @@
+{
+  "market": "US",
+  "date": "2026-12-09",
+  "indices": {
+    "primary": {
+      "name": "S&P 500",
+      "close": "7,258.07",
+      "change": "+0.01%"
+    },
+    "secondary": {
+      "name": "NASDAQ",
+      "close": "24,063.38",
+      "change": "+0.16%"
+    },
+    "tertiary": {
+      "name": "NYダウ",
+      "close": "50,735.17",
+      "change": "-0.01%"
+    },
+    "sub": {
+      "name": "米10年債利回り",
+      "value": "4.94%",
+      "change": "-0.07"
+    }
+  },
+  "top_sectors": [
+    "素材",
+    "資本財"
+  ],
+  "bottom_sectors": [
+    "ヘルスケア",
+    "生活必需品"
+  ],
+  "news_bullets": [
+    "海外メディアは「Stock Market Today: Dow, S&P 500, Nasdaq-100 Futures Slip as Investors Brace for Fed Rate Hike」と伝えた。",
+    "海外メディアは「Dow, S&P 500, Nasdaq Futures Slip Ahead Of Fed Rate Decision — Trump Demands ‘Lowest Interest Rate Of Any Country’」と伝えた。",
+    "海外メディアは「Nasdaq advances, Dow and S&P 500 end flat as the Fed points to two more hikes in 2027」と伝えた。",
+    "S&P 500は前日比+0.01%の7,258.07で上昇して取引を終えた。"
+  ],
+  "source_urls": [
+    "https://news.google.com/rss/articles/CBMixwFBVV95cUxOUFhCcGJvLVBZV2JWLWsyYjRPRVdFWkx2aWl5N29qREViYWY4VFZHSHRMaXdLZUVmb3R1YWxfXzNGRTlrbHdLZXl4TTdVcm5leEFabV9pZ1VVZmVLYnF4Q3dJdkt6eWFnaEJrQUdNQk9YYUEtRmVqX2kxMHVfNFdNeTRYc1lEQ1ptMm5KSXVUUEZZTElxOTcycEswd0hjanluMGZ0dGFJZXJ5Zlp4RGhXSEVyVVliYmxNQUt3RnhNSjNrQXhPUnNV?oc=5",
+    "https://news.google.com/rss/articles/CBMikwFBVV95cUxQOVFnS2x4UkhvMFVoM3Exc2FmS19DaURtYmc1dXdOTUU3eXczcm1pYVJVSXI0Wk53N0sweHhYWW41dUhjdmNDVGtGeS1lV0Mxc192c1VFRDlBSl9lMGZWbW9Ob2ZaWmk2Y0txVzVKX1dXTjhwd3RKWFpLMlNRWVo5ZVg1OHNILW05RE1RWEU1OFRwUUU?oc=5",
+    "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQVkFKa1JfOGZqdGVsQ3JmT3E1UDk5RUtMazlYTlg3eHZyNXhLWjR5Nl9STFUzajIyVkVBYU10S0RNdDZFeHM1b2ZKNEI5LXlLQW9yVzI2YWJsU3VoU3JIbEpXSlpCZEZwQmlVSW9JdEpGMGxQSjZVaVJLMGFBRU82aWlKTlBUbzdDNjZJbjdyT3d6WkRnU3NpNkVPQ2x6b0E5VWE2NmdSTGRvajUzei1VQ3JONTZOUURFWXcydHhEY0haakhfazhyRXB5WkNWd3FleXU2TnJvajB6S2FBUlRXRA?oc=5"
+  ],
+  "generated_at": "2026-12-10T08:55:16+00:00",
+  "mode": "daily",
+  "trading_day": true
+}
