@@ -1,0 +1,43 @@
+{
+  "market": "JP",
+  "date": "2026-12-09",
+  "indices": {
+    "primary": {
+      "name": "日経平均",
+      "close": "59,354.99",
+      "change": "-1.10%"
+    },
+    "secondary": {
+      "name": "TOPIX（ETF）",
+      "close": "406.60",
+      "change": "-0.73%"
+    },
+    "sub": {
+      "name": "ドル/円 (USD/JPY)",
+      "value": "160.73",
+      "change": "+0.40"
+    }
+  },
+  "top_sectors": [
+    "情報通信・サービスその他",
+    "食品"
+  ],
+  "bottom_sectors": [
+    "銀行",
+    "エネルギー資源"
+  ],
+  "news_bullets": [
+    "東証寄り付き 日経平均は反落 一時900円安、米半導体株安で。",
+    "東証前引け 日経平均は反落 一時900円安、AI・半導体株に売り。",
+    "東証大引け 日経平均は反落 657円安、キオクシアが大幅安。",
+    "日経平均は前日比-1.10%の59,354.99円で下落して取引を終えた。"
+  ],
+  "source_urls": [
+    "https://news.google.com/rss/articles/CBMibEFVX3lxTE9nb3k2ZkRmSFd0WFo1ZkI3TVA3aW1xM1dJTmwxMTlZZE1ldEdqU29ZNFFfOFR6VnVhMVRKWjZyWmpaLWFyLUgydVZTcUpKQ05GTzZyVVpBWnFQVGdyeTgzeGxSbUJjTGFhRlFnWQ?oc=5",
+    "https://news.google.com/rss/articles/CBMibEFVX3lxTE5TU011Uzk3bDVHTVdFTW01M2FhamNETDFRaG1QSk9Xc0pxNF8wNDNlWXh5SDZtY09VTTRFMThjS3FBNHJhZVZUVlJlLW1yRmxmWmNuX1J0NGI4eTBQUlFUdEEzalU4OGk5czhCaw?oc=5",
+    "https://news.google.com/rss/articles/CBMibEFVX3lxTFB1YkpHQ2JadmR4Q0s4ZTRkR2NTbXJMWFROVnVsS2syRnRUbHJhbzNScWxaSEFwVDFGVGZmUnRnczlLUjZWQjhFNmFpUEFLZ3QzMnVOQWFRWG1FWkdDT25HcjhZZXB5RDFENEcxZg?oc=5"
+  ],
+  "generated_at": "2026-12-10T23:41:38+00:00",
+  "mode": "daily",
+  "trading_day": true
+}
