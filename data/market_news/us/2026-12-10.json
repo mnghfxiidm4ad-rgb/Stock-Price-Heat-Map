@@ -1,0 +1,48 @@
+{
+  "market": "US",
+  "date": "2026-12-10",
+  "indices": {
+    "primary": {
+      "name": "S&P 500",
+      "close": "7,046.57",
+      "change": "-2.91%"
+    },
+    "secondary": {
+      "name": "NASDAQ",
+      "close": "23,334.34",
+      "change": "-3.03%"
+    },
+    "tertiary": {
+      "name": "NYダウ",
+      "close": "49,148.59",
+      "change": "-3.13%"
+    },
+    "sub": {
+      "name": "米10年債利回り",
+      "value": "4.93%",
+      "change": "-0.01"
+    }
+  },
+  "top_sectors": [
+    "生活必需品",
+    "コミュニケーション・サービス"
+  ],
+  "bottom_sectors": [
+    "情報技術",
+    "素材"
+  ],
+  "news_bullets": [
+    "海外メディアは「Stock market today: Dow falls 1,500 points, S&P 500 and Nasdaq tank as Fed, AI angst returns」と伝えた。",
+    "海外メディアは「The Fed Just Raised Rates for the Second Time This Year. History Says the S&P 500 Will Do This in 2027」と伝えた。",
+    "海外メディアは「The Dogs of the Dow Are Crushing the S&P 500 This Year. Can They Do It Again in 2027?」と伝えた。",
+    "S&P 500は前日比-2.91%の7,046.57で下落して取引を終えた。"
+  ],
+  "source_urls": [
+    "https://finance.yahoo.com/markets/live/stock-market-today-cpi-report-weighs-on-dow-nasdaq-sinks-with-jensen-huangs-congressional-hearing-in-focus-161819073.html",
+    "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNUF94azRQMUJ6eHY4d25pdjIxa09PMUFScl9jV3JtV2lQbHFIMHhxbTZWeERrRENjOFAyQXVQOWd6cU1PQzVPdDA3WGs5TFM2aEI4aEhpMlpXYW9kM1hlNU41SWoxZUxGQ29NT0lkWjBxMExTUEhRNHFmZi14YWFqRVU4N2NGMWk3T2wzTEV1aVFkY196bXV3cjM3Y3dMXzhnLXp2WDFsdl81b2lHLWc1Z29ERlJCTmlwMWRycDFkOFI4dGlOVmRGVnRXRXZFejJkbTlQS0RqRjRscDNpOFczakp3?oc=5",
+    "https://news.google.com/rss/articles/CBMiygFBVV95cUxNNUdMTlc2RF9PcWxlSHc0NDZ3X0hZUndudnBHQU1mcEpjYVJRR2FyaExWd2ZVLXdmWnRyMEZFa25fMENTMWllOFJxLUIzTV9NZ205aHJNdVpOQzR3SzN3YjQ1czM5YzkteVRQcEJfdVExRWVtOVdqS2otMFI2UXpqMWppRzdxTUdWRHFoZEVIQUNTX3Nfc1FZZmR3SXRIS25yN043OEVCT1R1UVJMaWI1R1RieGkzZGNBQW5CdUlkQ3NXU0xJR1I0ZFZB?oc=5"
+  ],
+  "generated_at": "2026-12-11T10:27:13+00:00",
+  "mode": "daily",
+  "trading_day": true
+}
