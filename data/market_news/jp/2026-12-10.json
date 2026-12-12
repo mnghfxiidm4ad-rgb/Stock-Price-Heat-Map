@@ -1,0 +1,43 @@
+{
+  "market": "JP",
+  "date": "2026-12-10",
+  "indices": {
+    "primary": {
+      "name": "日経平均",
+      "close": "59,814.04",
+      "change": "+0.77%"
+    },
+    "secondary": {
+      "name": "TOPIX（ETF）",
+      "close": "409.80",
+      "change": "+0.79%"
+    },
+    "sub": {
+      "name": "ドル/円 (USD/JPY)",
+      "value": "161.09",
+      "change": "+0.36"
+    }
+  },
+  "top_sectors": [
+    "不動産",
+    "建設・資材"
+  ],
+  "bottom_sectors": [
+    "医薬品",
+    "食品"
+  ],
+  "news_bullets": [
+    "日経平均終値459円高 玉虫色のFOMC、「リリーフラリー」は不発。",
+    "東証寄り付き 日経平均が急反発 一時6万円台 AI・半導体関連に買い。",
+    "日経平均、米半導体株高が追い風 円安圧力も支え（先読み株式相場）。",
+    "日経平均は前日比+0.77%の59,814.04円で上昇して取引を終えた。"
+  ],
+  "source_urls": [
+    "https://news.google.com/rss/articles/CBMibEFVX3lxTE1kaFBidThwUVJGeWxEUXdqSVZTWXBKd0FlcDNncGU5d2E4NWpDVmVaUlZQOWZqVnlXTEY4Vk5EVTJjemM3QkR1bnBFMXE2cS1vNDhlb0ZFek4wUHp1cU5jX3NwT0FRRjZLZm1URQ?oc=5",
+    "https://news.google.com/rss/articles/CBMibEFVX3lxTE9NYUd6TW42UnpTUWZXcmI2bFc0VDBGZVR4ZHJJUVUyTW1idHNlR1F4QXpHMUx4UW92UWw4MWNram5icXRuLS1WSVAtbV9hdGVHWkVFZWdwR1lJcnQyVHEwNmJqT3o5Q0ZUMVZ3bQ?oc=5",
+    "https://news.google.com/rss/articles/CBMibEFVX3lxTE1heTRDcVdHNk9EYzZUXzRqWEFPdXBWcDU3RnBDSVFwZk1kNU41c2hfc0FkZE1xV19JVTdWeUNJeGJ0dkw2amNBX1hsTTFjemNkZUFkYW0zbWpEQjBndjRLWFNtOU1CVnRkNDYzag?oc=5"
+  ],
+  "generated_at": "2026-12-12T00:02:25+00:00",
+  "mode": "daily",
+  "trading_day": true
+}
