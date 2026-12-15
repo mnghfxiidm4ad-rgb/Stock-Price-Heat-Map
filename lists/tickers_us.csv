@@ -10,6 +10,7 @@ AAON,AAON,"AAON, Inc.",NASDAQ,NASDAQ
 AAPG,AAPG,Ascentage Pharma Group International,NASDAQ,NASDAQ
 AAPL,AAPL,Apple Inc.,NASDAQ,NASDAQ
 AARD,AARD,"Aardvark Therapeutics, Inc.",NASDAQ,NASDAQ
+AASE,AASE,Agassi Sports Entertainment Corp.,NASDAQ,NASDAQ
 ABAT,ABAT,American Battery Technology Company,NASDAQ,NASDAQ
 ABCL,ABCL,AbCellera Biologics Inc.,NASDAQ,NASDAQ
 ABEO,ABEO,Abeona Therapeutics Inc.,NASDAQ,NASDAQ
@@ -345,6 +346,7 @@ AVNW,AVNW,"Aviat Networks, Inc.",NASDAQ,NASDAQ
 AVO,AVO,"Mission Produce, Inc.",NASDAQ,NASDAQ
 AVPT,AVPT,"AvePoint, Inc.",NASDAQ,NASDAQ
 AVR,AVR,Anteris Technologies Global Corp.,NASDAQ,NASDAQ
+AVRX,AVRX,"Avere Therapeutics, Inc.",NASDAQ,NASDAQ
 AVT,AVT,"Avnet, Inc.",NASDAQ,NASDAQ
 AVTX,AVTX,"Avalo Therapeutics, Inc.",NASDAQ,NASDAQ
 AVX,AVX,Avax One Technology Ltd.,NASDAQ,NASDAQ
@@ -953,7 +955,6 @@ DRDB,DRDB,Roman DBDR Acquisition Corp. II,NASDAQ,NASDAQ
 DRH,DRH,Diamondrock Hospitality Company,NASDAQ,NASDAQ
 DRIO,DRIO,DarioHealth Corp.,NASDAQ,NASDAQ
 DRK,DRK,DarkHorse Technologies Inc.,NASDAQ,NASDAQ
-DRMA,DRMA,"Dermata Therapeutics, Inc.",NASDAQ,NASDAQ
 DRS,DRS,"Leonardo DRS, Inc.",NASDAQ,NASDAQ
 DRTS,DRTS,Alpha Tau Medical Ltd.,NASDAQ,NASDAQ
 DRVN,DRVN,Driven Brands Holdings Inc.,NASDAQ,NASDAQ
@@ -1122,6 +1123,7 @@ FBIOP,FBIOP,"Fortress Biotech, Inc.",NASDAQ,NASDAQ
 FBIZ,FBIZ,"First Business Financial Services, Inc.",NASDAQ,NASDAQ
 FBLA,FBLA,"FB Bancorp, Inc.",NASDAQ,NASDAQ
 FBLG,FBLG,"FibroBiologics, Inc.",NASDAQ,NASDAQ
+FBLL,FBLL,Football Manager SPAC Inc.,NASDAQ,NASDAQ
 FBNC,FBNC,First Bancorp,NASDAQ,NASDAQ
 FBYD,FBYD,"Falcon's Beyond Global, Inc.",NASDAQ,NASDAQ
 FBYDP,FBYDP,"Falcon's Beyond Global, Inc.",NASDAQ,NASDAQ
@@ -1201,6 +1203,7 @@ FMAO,FMAO,"Farmers & Merchants Bancorp, Inc.",NASDAQ,NASDAQ
 FMBH,FMBH,"First Mid Bancshares, Inc.",NASDAQ,NASDAQ
 FMFC,FMFC,Kandal M Venture Limited,NASDAQ,NASDAQ
 FMNB,FMNB,Farmers National Banc Corp.,NASDAQ,NASDAQ
+FMND,FMND,Formind Group Inc.,NASDAQ,NASDAQ
 FMST,FMST,Foremost Clean Energy Ltd.,NASDAQ,NASDAQ
 FNKO,FNKO,"Funko, Inc.",NASDAQ,NASDAQ
 FNLC,FNLC,"First Bancorp, Inc (ME)",NASDAQ,NASDAQ
@@ -1255,7 +1258,6 @@ FTLF,FTLF,"FitLife Brands, Inc.",NASDAQ,NASDAQ
 FTNT,FTNT,"Fortinet, Inc.",NASDAQ,NASDAQ
 FTRE,FTRE,Fortrea Holdings Inc.,NASDAQ,NASDAQ
 FUFU,FUFU,BitFuFu Inc.,NASDAQ,NASDAQ
-FULC,FULC,"Fulcrum Therapeutics, Inc.",NASDAQ,NASDAQ
 FULT,FULT,Fulton Financial Corporation,NASDAQ,NASDAQ
 FULTP,FULTP,Fulton Financial Corporation,NASDAQ,NASDAQ
 FUNC,FUNC,First United Corporation,NASDAQ,NASDAQ
@@ -2294,7 +2296,6 @@ NXPI,NXPI,NXP Semiconductors N.V.,NASDAQ,NASDAQ
 NXPL,NXPL,NextPlat Corp,NASDAQ,NASDAQ
 NXST,NXST,"Nexstar Media Group, Inc.",NASDAQ,NASDAQ
 NXT,NXT,Nextpower Inc.,NASDAQ,NASDAQ
-NXTC,NXTC,"NextCure, Inc.",NASDAQ,NASDAQ
 NXTS,NXTS,Nexentis Technologies Inc.,NASDAQ,NASDAQ
 NXTT,NXTT,Next Technology Holding Inc.,NASDAQ,NASDAQ
 NYAX,NYAX,Nayax Ltd.,NASDAQ,NASDAQ
@@ -2795,7 +2796,6 @@ RXRX,RXRX,"Recursion Pharmaceuticals, Inc.",NASDAQ,NASDAQ
 RXST,RXST,"RxSight, Inc.",NASDAQ,NASDAQ
 RXT,RXT,"Rackspace Technology, Inc.",NASDAQ,NASDAQ
 RYAAY,RYAAY,Ryanair Holdings plc,NASDAQ,NASDAQ
-RYET,RYET,Ruanyun Edai Technology Inc.,NASDAQ,NASDAQ
 RYM,RYM,"RYTHM, Inc.",NASDAQ,NASDAQ
 RYOJ,RYOJ,"rYojbaba Co., Ltd.",NASDAQ,NASDAQ
 RYTM,RYTM,"Rhythm Pharmaceuticals, Inc.",NASDAQ,NASDAQ
@@ -2937,6 +2937,7 @@ SLNHP,SLNHP,"Soluna Holdings, Inc.",NASDAQ,NASDAQ
 SLRC,SLRC,SLR Investment Corp.,NASDAQ,NASDAQ
 SLS,SLS,"SELLAS Life Sciences Group, Inc.",NASDAQ,NASDAQ
 SLSN,SLSN,"Solesence, Inc.",NASDAQ,NASDAQ
+SLTE,SLTE,"Slate Medicines, Inc.",NASDAQ,NASDAQ
 SLXN,SLXN,Silexion Therapeutics Corp,NASDAQ,NASDAQ
 SMBC,SMBC,"Southern Missouri Bancorp, Inc.",NASDAQ,NASDAQ
 SMCI,SMCI,"Super Micro Computer, Inc.",NASDAQ,NASDAQ
@@ -3414,7 +3415,6 @@ WFF,WFF,WF Holding Limited,NASDAQ,NASDAQ
 WFRD,WFRD,Weatherford International Corp,NASDAQ,NASDAQ
 WGS,WGS,GeneDx Holdings Corp.,NASDAQ,NASDAQ
 WHF,WHF,"WhiteHorse Finance, Inc.",NASDAQ,NASDAQ
-WHFCL,WHFCL,"WhiteHorse Finance, Inc.",NASDAQ,NASDAQ
 WHLR,WHLR,"Wheeler Real Estate Investment Trust, Inc.",NASDAQ,NASDAQ
 WHLRD,WHLRD,"Wheeler Real Estate Investment Trust, Inc.",NASDAQ,NASDAQ
 WHLRL,WHLRL,"Wheeler Real Estate Investment Trust, Inc.",NASDAQ,NASDAQ
@@ -4787,7 +4787,6 @@ IVT,IVT,InvenTrust Properties Corp.,NYSE,NYSE
 IVZ,IVZ,Invesco Ltd,NYSE,NYSE
 IX,IX,ORIX Corporation American Depositary Shares,NYSE,NYSE
 J,J,Jacobs Solutions Inc.,NYSE,NYSE
-JACS,JACS,Jackson Acquisition Company II,NYSE,NYSE
 JAGU,JAGU,Jaguar Uranium Corp.,NYSE American,NYSE American
 JAN,JAN,"Janus Living, Inc.",NYSE,NYSE
 JBGS,JBGS,JBG SMITH Properties Common Shares,NYSE,NYSE
@@ -5255,7 +5254,6 @@ OGC,OGC,OceanaGold Corporation Common Shares,NYSE,NYSE
 OGE,OGE,OGE Energy Corp,NYSE,NYSE
 OGEN,OGEN,Oragenics Inc.,NYSE American,NYSE American
 OGG,OGG,Osisko Gold Group Inc. Common Shares,NYSE,NYSE
-OGN,OGN,Organon & Co.,NYSE,NYSE
 OGS,OGS,"ONE Gas, Inc.",NYSE,NYSE
 OHI,OHI,"Omega Healthcare Investors, Inc.",NYSE,NYSE
 OI,OI,"O-I Glass, Inc.",NYSE,NYSE
@@ -5719,7 +5717,6 @@ STAG,STAG,"Stag Industrial, Inc.",NYSE,NYSE
 STC,STC,Stewart Information Services Corporation,NYSE,NYSE
 STDN,STDN,"Standard Nuclear, Inc.",NYSE,NYSE
 STE,STE,STERIS plc (Ireland),NYSE,NYSE
-STEM,STEM,"Stem, Inc.",NYSE,NYSE
 STEW,STEW,"SRH Total Return Fund, Inc.",NYSE,NYSE
 STG,STG,Sunlands Technology Group American Depositary Sh,NYSE,NYSE
 STK,STK,Columbia Seligman Premium Technology Growth Fund,NYSE,NYSE
