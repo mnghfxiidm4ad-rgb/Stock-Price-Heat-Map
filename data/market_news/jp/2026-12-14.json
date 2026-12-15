@@ -1,0 +1,43 @@
+{
+  "market": "JP",
+  "date": "2026-12-14",
+  "indices": {
+    "primary": {
+      "name": "日経平均",
+      "close": "58,683.56",
+      "change": "+1.94%"
+    },
+    "secondary": {
+      "name": "TOPIX（ETF）",
+      "close": "401.40",
+      "change": "+1.13%"
+    },
+    "sub": {
+      "name": "ドル/円 (USD/JPY)",
+      "value": "161.41",
+      "change": "-0.15"
+    }
+  },
+  "top_sectors": [
+    "不動産",
+    "医薬品"
+  ],
+  "bottom_sectors": [
+    "金融（除く銀行）",
+    "銀行"
+  ],
+  "news_bullets": [
+    "日銀12月短観、利上げ継続後押し 景況感・収益堅調で賃上げ途切れず。",
+    "企業の設備投資意欲、利上げ加速でも崩れず 日銀短観で上方修正。",
+    "営業毎旬報告（12月10日現在）。",
+    "日経平均は前日比+1.94%の58,683.56円で上昇して取引を終えた。"
+  ],
+  "source_urls": [
+    "https://news.google.com/rss/articles/CBMibEFVX3lxTE5OcjhRR2lsWHpwUnFmUWtzWGRxV19ucFh3c2haNE91SHliT3V5dmIxczh4MHZOVFhPazZiQXJnY3VZc2tPMEoxeWVFTHlFaVJULUpsY3BycjJnR0dvYTUxYXZWR2VTOTFmM2xKUg?oc=5",
+    "https://news.google.com/rss/articles/CBMibEFVX3lxTE9xTWE5WmEtSFFsOV9aY3A4cUkxeXUzNkZsbVVEN0llM3hCLWxIem1tYmVDN2ViaktSN29sa3ZCaWVRN0xBYjFQWDlKTk16XzUtTl9GSS1FWFh5ZkpPXzJlcVI2SHlfSkpkMWZoRg?oc=5",
+    "http://www.boj.or.jp/statistics/boj/other/acmai/release/2026/ac261210.htm"
+  ],
+  "generated_at": "2026-12-15T03:01:53+00:00",
+  "mode": "daily",
+  "trading_day": true
+}
