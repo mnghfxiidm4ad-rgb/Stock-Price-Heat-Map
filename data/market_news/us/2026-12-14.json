@@ -1,0 +1,48 @@
+{
+  "market": "US",
+  "date": "2026-12-14",
+  "indices": {
+    "primary": {
+      "name": "S&P 500",
+      "close": "6,984.58",
+      "change": "-1.15%"
+    },
+    "secondary": {
+      "name": "NASDAQ",
+      "close": "23,308.75",
+      "change": "-1.18%"
+    },
+    "tertiary": {
+      "name": "NYダウ",
+      "close": "48,499.55",
+      "change": "-1.01%"
+    },
+    "sub": {
+      "name": "米10年債利回り",
+      "value": "4.86%",
+      "change": "-0.02"
+    }
+  },
+  "top_sectors": [
+    "公益事業",
+    "一般消費財"
+  ],
+  "bottom_sectors": [
+    "コミュニケーション・サービス",
+    "情報技術"
+  ],
+  "news_bullets": [
+    "海外メディアは「Dow, S&P 500, Nasdaq Futures Climb Overnight After Weekly Loss, Markets Await Key Inflation Data — VKTX, PFG, CCMP, ARM, FLUT Stocks In Focus」と伝えた。",
+    "海外メディアは「HSBC, Oppenheimer expect 20% gain for S&P 500 by end of 2027 on earnings optimism」と伝えた。",
+    "海外メディアは「We're at a 'critical juncture' for both the S&P 500 and Nasdaq-100, says Fairlead's Katie Stockton」と伝えた。",
+    "S&P 500は前日比-1.15%の6,984.58で下落して取引を終えた。"
+  ],
+  "source_urls": [
+    "https://news.google.com/rss/articles/CBMikwFBVV95cUxNRXJLN0Z0blNpWTB5WnE0WGFZTWNXaWVmTEVFazZkYVVhRFBLbTc2cmJIeGpYVWtqd0VzdWFDYVFaWlQ2RGJpRHdSYkV5R1laREtsZ2t1b1pTbWFCX3FZRmJ4RFlEbXZIOFFnVXRNSDBtZmEyRzE0aHdPYnY5ZW9TZlpVME1fZ0d0Nm9RbnJZUWozVzQ?oc=5",
+    "https://news.google.com/rss/articles/CBMioAFBVV95cUxNN21wYWhKekxtNXBONnozV1A2YktfMFRNREZrd2xvMU9HOWFwUWZUQVViNTU2TWQyczdiWkxUX3NLelBhLUVMMnRhSWpqcHlHb05HTGhIZ3BmZktmOE5wcnUydXNha1Mya0NoM2tDRGt3NGFmbmVVaUQxMVRHZkVTaElSY3QtRGhITmxibDlLdGJ2MzhITExzOWdEZXRiTVlm?oc=5",
+    "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPdE94ai1DTFl1THpRNGoyUkgzbTRkcmNYdUNZalZXZGljZTFFc0ZxV0JNemlNUjZ4OW9Yek42eVo0T1JRZnlaUTZJUXRHX2p5cE5JdzZqWmtWcmxlRHdCT0xZWWtHdjNOMEZWTDlfNFhHN0o2dUk0M2kyVGFTSTJKNjh4QV9YQ0hQZnNaNkd3Uzl6VVVQeWczcExGdnNJNE5KdTcwcndwWlBSeUQ4TVBBcUV1YkRCQ0d1dGZFQWpLcEFJWGoyblBBTllzUXdnTXhf?oc=5"
+  ],
+  "generated_at": "2026-12-15T15:00:24+00:00",
+  "mode": "daily",
+  "trading_day": true
+}
