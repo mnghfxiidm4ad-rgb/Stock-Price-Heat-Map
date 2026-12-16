@@ -1,0 +1,42 @@
+{
+  "market": "JP",
+  "date": "2026-12-15",
+  "indices": {
+    "primary": {
+      "name": "日経平均",
+      "close": "58,198.21",
+      "change": "-0.83%"
+    },
+    "secondary": {
+      "name": "TOPIX（ETF）",
+      "close": "398.40",
+      "change": "-0.75%"
+    },
+    "sub": {
+      "name": "ドル/円 (USD/JPY)",
+      "value": "161.76",
+      "change": "+0.35"
+    }
+  },
+  "top_sectors": [
+    "電気・ガス",
+    "機械"
+  ],
+  "bottom_sectors": [
+    "銀行",
+    "医薬品"
+  ],
+  "news_bullets": [
+    "短観（12月）＜調査全容＞。",
+    "Most Asian Markets Gain at Monday's Close Amid Tech Stocks Recovery, Pending Economic Data。",
+    "日経平均は前日比-0.83%の58,198.21円で下落して取引を終えた。",
+    "電気・ガス、機械セクターが上昇率上位となった。"
+  ],
+  "source_urls": [
+    "https://www.boj.or.jp/statistics/tk/tankan12b.htm",
+    "https://finance.yahoo.com/markets/world-indices/articles/most-asian-markets-gain-monday-114001412.html"
+  ],
+  "generated_at": "2026-12-16T17:43:02+00:00",
+  "mode": "daily",
+  "trading_day": true
+}
