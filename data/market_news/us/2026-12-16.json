@@ -1,0 +1,42 @@
+{
+  "market": "US",
+  "date": "2026-12-16",
+  "indices": {
+    "primary": {
+      "name": "S&P 500",
+      "close": "6,974.08",
+      "change": "+1.17%"
+    },
+    "secondary": {
+      "name": "NASDAQ",
+      "close": "23,448.50",
+      "change": "+1.48%"
+    },
+    "tertiary": {
+      "name": "NYダウ",
+      "close": "47,916.42",
+      "change": "+0.43%"
+    },
+    "sub": {
+      "name": "米10年債利回り",
+      "value": "4.89%",
+      "change": "+0.06"
+    }
+  },
+  "top_sectors": [],
+  "bottom_sectors": [],
+  "news_bullets": [
+    "海外メディアは「Dow Jones, S&P 500 and Nasdaq Futures Rise as Inflation and Interest Rate Concerns Persist」と伝えた。",
+    "海外メディアは「Wall Street Futures Point Higher as Investors Assess Inflation and Interest Rate Outlook: Dow Jones, S&P, Nasdaq」と伝えた。",
+    "海外メディアは「S&P 500 and Nasdaq rise as Micron leads chip rebound after $8.5 billion Apple deal」と伝えた。",
+    "S&P 500は前日比+1.17%の6,974.08で上昇して取引を終えた。"
+  ],
+  "source_urls": [
+    "https://news.google.com/rss/articles/CBMie0FVX3lxTE8zQjVIZ0VGaEpBNHBkSndaZkNSRHZyUFdVcUFNcXVKWVNCNE9wbmVrT0lKQ3JfdUdpXzFRRUtCbXdRN05LZmhDUGhzUldvRkhpTlRYcGpCTTRoX2MzTHY4dVY1Wld3ZVVpRWtwekRZelIzbzEtRFIyd21kNA?oc=5",
+    "https://news.google.com/rss/articles/CBMingFBVV95cUxOaVhLM0haZFBscUdrOVJoMUJqeE5xYzFMQ2JPUXJ1d1hrZmJnWlNRaEpadWh6azdiSnN1TXYwVU5pMFh6MkpOaTVNMS02YjBERmRGcXhCVTdMMVczQUtFb00tZkNFejVHQWZOT1hWNExjTWMwV3EweUdFaTRpMXRRVllWN3VIWUJudE1FZGdfMWpmQnFGblB0Z0tPMURaZw?oc=5",
+    "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZGFidVk3dWhIYTYzNWxGXy1veHBIT1BLYjdGNDlhZ0RrdkR6UnVRZjBUWUhTMUtWLTN4bVRCVC03dmJ6amdiQVBOZVA0dGtMMzVRSktrcmpkcmF3NzJVTmdJaFUzWFFYYm1GN1hZYTJjY3llelBES0FsREtsb3VWZm9Ia1BRY0JVYTc3TlBrZUZ5TXdFVTNsSFRTN1R0ekJGNnVUOUk4T2gyeGc?oc=5"
+  ],
+  "generated_at": "2026-12-17T01:29:27+00:00",
+  "mode": "daily",
+  "trading_day": true
+}
