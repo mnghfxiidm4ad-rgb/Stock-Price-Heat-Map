@@ -1,0 +1,48 @@
+{
+  "market": "US",
+  "date": "2026-12-17",
+  "indices": {
+    "primary": {
+      "name": "S&P 500",
+      "close": "7,196.60",
+      "change": "+3.19%"
+    },
+    "secondary": {
+      "name": "NASDAQ",
+      "close": "24,420.18",
+      "change": "+4.14%"
+    },
+    "tertiary": {
+      "name": "NYダウ",
+      "close": "48,973.79",
+      "change": "+2.21%"
+    },
+    "sub": {
+      "name": "米10年債利回り",
+      "value": "4.97%",
+      "change": "+0.08"
+    }
+  },
+  "top_sectors": [
+    "情報技術",
+    "エネルギー"
+  ],
+  "bottom_sectors": [
+    "ヘルスケア",
+    "生活必需品"
+  ],
+  "news_bullets": [
+    "海外メディアは「Stock Market Today: Dow, S&P 500, Nasdaq-100 Futures Sink After Fed Raises Rates and Signals More Hikes Ahead」と伝えた。",
+    "海外メディアは「Stock Market Today: Nasdaq, S&P 500 Soar as Nvidia Paces AI Rally; Dow Jumps More Than 700 Points」と伝えた。",
+    "海外メディアは「Stock Market Today: Dow Jones, S&P 500, Nasdaq 100 Futures Rise as Trump Expands White House AI Accord」と伝えた。",
+    "S&P 500は前日比+3.19%の7,196.60で上昇して取引を終えた。"
+  ],
+  "source_urls": [
+    "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNMFk0Q0VubG85UEZnRm45WHRRY05UVEM2aDQ1aktQbkl4TVFiZWJyekdaZUQyWVVBa3gzcEhSc212X1ZJeE5kUXVGMmJ0WU1UcTQ3ZUVCSmZrV1pyXzVwb3A3bWtQU0FIMW8wVkc4VnRsMFJHenBUbE9ISkJQb0VrRzUtU192M1kxQ0ZPaF9wc0tCY3hTV2JyTGlXUUYzMGplMTBER25hdHpKT1A3NlhCNEJYXzIzWU1ZamlzY2tTR3pmVmVBNV9DS3d4b19BLUNmTFMzRkhncXd5WVk?oc=5",
+    "https://news.google.com/rss/articles/CBMilwFBVV95cUxQN1ZEaWZKa203U3JLYXpLaW5sUkZ4NkFXYzdjVjFBTG1UbnpzLVJaSVNqVVBUTWF1c2xNcC0zeFZ0akF4TDBnamdVMThFaUZKT0V3TXdkbVk3R3ZPaWJQS2xDSFk1ZHZtODZBS2xZVlI0eWdlakJtZlpzM0U1emd5MDJZZ0dvTWRxN05mTXpfWUgyZ0RkdEU4?oc=5",
+    "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQNGFsOE5RMTdvLWFVbWwxVG5LUEpCa25sMkFQMVJnT0loMG1zX3BNNzQwd3NjcTktdzBTT2VDZC1vV1ExYTctb3NDVHBEY0tKOUlOSF9FckFlOTh6SFJpT3o4NFhGTVM3eHdvNlFVeWdjRjViOEc5eEp2N3ZkVHhsZlQzOGJ5a0pRRzFGNlB3TGtOSTY1anVCQkt4dF90RnNZTVh6XzZIQVFDQTVWSlhGbDVody0wX2RkWldnWm9NYTMxRk9ra1Y5YTNiR0I0RlFYUVlFdXBSZExfZWpUQVh2OHpETFNHVVhBS2h0SkU1TkpFWkZVcU9wMVRsc2U?oc=5"
+  ],
+  "generated_at": "2026-12-17T23:42:36+00:00",
+  "mode": "daily",
+  "trading_day": true
+}
