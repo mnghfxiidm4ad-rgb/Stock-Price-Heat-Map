@@ -1,0 +1,43 @@
+{
+  "market": "JP",
+  "date": "2026-12-17",
+  "indices": {
+    "primary": {
+      "name": "日経平均",
+      "close": "59,765.96",
+      "change": "+2.99%"
+    },
+    "secondary": {
+      "name": "TOPIX（ETF）",
+      "close": "400.70",
+      "change": "+1.73%"
+    },
+    "sub": {
+      "name": "ドル/円 (USD/JPY)",
+      "value": "161.28",
+      "change": "-0.51"
+    }
+  },
+  "top_sectors": [
+    "電機・精密",
+    "鉄鋼・非鉄"
+  ],
+  "bottom_sectors": [
+    "自動車・輸送機",
+    "運輸・物流"
+  ],
+  "news_bullets": [
+    "東証10時 日経平均は一段高 AI半導体に買い続く、一時1100円高。",
+    "【FX】12/17 ドル円162円台！英・欧・日銀の利上げで為替はどう動く？ ｜為替市場ニュースの振り返り、今日の見通し。",
+    "日経平均終値1732円高、AI半導体に買い優勢 年末ラリーに弾み。",
+    "日経平均は前日比+2.99%の59,765.96円で上昇して取引を終えた。"
+  ],
+  "source_urls": [
+    "https://news.google.com/rss/articles/CBMibEFVX3lxTE44cVZEcFFBM0JqMEpMSzNuV1VBbGlSeDFiZWg1WWZqOFhfT0JoUE9BdVQ3QWp4YVJUYVJwVWg0bllBUEJaVFZ5OHZwbnpvNWZBXzR3YnBFampveW1KNVBtX25xdkdvUENUSkxXUQ?oc=5",
+    "https://news.google.com/rss/articles/CBMiY0FVX3lxTE41RXlJZXZ0ZlByQmlwek1odTlGWjFVREJuU1Ata09TWlFNUm5XbHNNa1ZEUUlhU29jUU0zM3A4RGlpVHFGekNIcFJuNU5IUmMzdGNrd0tmM0FHMHVIMmVKSTBYVQ?oc=5",
+    "https://news.google.com/rss/articles/CBMibEFVX3lxTE5zcllSVGdfWnJSdlFrTmtMd0Q4b2ZWNXk3ekhxQ3VBak1YYURvbFpLS0xIeTZMN0FoOExwQzBVQmlqNVFiMWVUMDBoX041SHFuODJONkVjUFpySHhVSWFTd0ZUejFYbVlkalpxSg?oc=5"
+  ],
+  "generated_at": "2026-12-17T13:55:24+00:00",
+  "mode": "daily",
+  "trading_day": true
+}
