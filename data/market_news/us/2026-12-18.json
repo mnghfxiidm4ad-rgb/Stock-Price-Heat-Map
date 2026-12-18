@@ -1,0 +1,48 @@
+{
+  "market": "US",
+  "date": "2026-12-18",
+  "indices": {
+    "primary": {
+      "name": "S&P 500",
+      "close": "7,301.33",
+      "change": "+1.46%"
+    },
+    "secondary": {
+      "name": "NASDAQ",
+      "close": "24,888.18",
+      "change": "+1.92%"
+    },
+    "tertiary": {
+      "name": "NYダウ",
+      "close": "49,574.63",
+      "change": "+1.23%"
+    },
+    "sub": {
+      "name": "米10年債利回り",
+      "value": "4.98%",
+      "change": "+0.01"
+    }
+  },
+  "top_sectors": [
+    "コミュニケーション・サービス",
+    "エネルギー"
+  ],
+  "bottom_sectors": [
+    "不動産",
+    "ヘルスケア"
+  ],
+  "news_bullets": [
+    "海外メディアは「US Stock Market Today: Dow Jones, S&P 500, Nasdaq Composite rise for third straight day - CNBC TV18」と伝えた。",
+    "海外メディアは「Wars, Fed Hikes, and 3 Negative Jobs Reports Couldn't Stop S&P 500 Earnings Estimates From Rising」と伝えた。",
+    "海外メディアは「Stock market today: Dow, S&P 500, Nasdaq extend gains for third day, easing December losses」と伝えた。",
+    "S&P 500は前日比+1.46%の7,301.33で上昇して取引を終えた。"
+  ],
+  "source_urls": [
+    "https://news.google.com/rss/articles/CBMiswFBVV95cUxNY0hFek5NcW1zMzNmYzZ2WXFCRTljYWhwQmpIZ1VNVEpFQmxCdG8tMFFVeUhCaE5McWRBN1lWTGxCTXRUcGlxaFF4WWZUN3ZyVzR2RFlEOGxZNWRzdlJITThTOXdiRWs4ZUpaNVhhZ2xxNFVzMlFucHdCYk1FWWdSejJqTHp5LXkyVzlKOWRmREJsWVY1SURPLUt4ZzBaaGRQZmpYOWZKd2cyRGRqN2RvRngxUQ?oc=5",
+    "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPUUo2TFgtVGNyNUNjZzRqVkRIQU5PSWJYcjRHT1FtT28ySUptWGhDMnlVSWJkX3lLc0tmX1U5OHlPZzVBcG9MbENoMV9SRGw0YmZlTUIxWmVkaXUtdXRVVm9tRjF6SzUwakYwRHBIRHoydmVFZ3NuWGFiNzVDd3ZPZS04cVhZaHk2dGhBbkE2c3pramRLZVB4S2VRNmRac253cmhmeXpOd3ZNOXN1aThscHhRZXNUSHFEWXFsSDZHak9vSjFsclhRUldsVjRwQVdPUWdTMlROUGMyUQ?oc=5",
+    "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-18-dow-sp-500-nasdaq-micron-141321197.html"
+  ],
+  "generated_at": "2026-12-18T23:46:44+00:00",
+  "mode": "daily",
+  "trading_day": true
+}
