@@ -1,0 +1,43 @@
+{
+  "market": "JP",
+  "date": "2026-12-18",
+  "indices": {
+    "primary": {
+      "name": "日経平均",
+      "close": "60,482.35",
+      "change": "+1.20%"
+    },
+    "secondary": {
+      "name": "TOPIX（ETF）",
+      "close": "404.30",
+      "change": "+0.90%"
+    },
+    "sub": {
+      "name": "ドル/円 (USD/JPY)",
+      "value": "161.54",
+      "change": "-0.61"
+    }
+  },
+  "top_sectors": [
+    "商社・卸売",
+    "エネルギー資源"
+  ],
+  "bottom_sectors": [
+    "小売",
+    "鉄鋼・非鉄"
+  ],
+  "news_bullets": [
+    "東証前引け 日経平均は続伸 一時1100円高、AI・半導体がけん引。",
+    "東証寄り付き 日経平均は続伸 一時800円高、AI半導体がけん引。",
+    "東証後場寄り 日経平均は強含み 日銀利上げ「予想通り」。",
+    "日経平均は前日比+1.20%の60,482.35円で上昇して取引を終えた。"
+  ],
+  "source_urls": [
+    "https://news.google.com/rss/articles/CBMibEFVX3lxTE9RZ0piZkpXWGt6TXJKVlpld2xNSDd2a3FfWmphaEdOUnAtekEwajZYU01RUWNZYlVtM1U3M3hXV1VJRWxXNWc5R2UxTjFPZVVqSkV3Nmx1MU9XOUl6SGRoZ2dfaW9odnlPaVpaZA?oc=5",
+    "https://news.google.com/rss/articles/CBMibEFVX3lxTFBDT01yd2JVRFN3QTdpWVZWUk9QS0ZldTVUcm54bWJSeGFNYzlfYWR0Z2xFUF94TXc0RU95eUppa2RWRkJZSGVCS1BfNDZoWGRKU1dNbHNCZEpQTGNnVWJzLVdDdXlPNTM5dXZRWg?oc=5",
+    "https://news.google.com/rss/articles/CBMibEFVX3lxTFBGOUJtRDZWMEhLeTVqOUZEV3F0RWVwUjhia2o5NDNPMGRjNW5hM29hRW1DOUFmLXNmVXhMUlpPN3NsTjYyVWRqUUxsaV9Hcmt3dkR3S19xT1Iyb1ROckZfa2VZNHlXcFR6SXlRQw?oc=5"
+  ],
+  "generated_at": "2026-12-18T13:32:09+00:00",
+  "mode": "daily",
+  "trading_day": true
+}
