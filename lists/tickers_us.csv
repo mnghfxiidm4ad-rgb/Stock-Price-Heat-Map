@@ -11,6 +11,7 @@ AAPG,AAPG,Ascentage Pharma Group International,NASDAQ,NASDAQ
 AAPL,AAPL,Apple Inc.,NASDAQ,NASDAQ
 AARD,AARD,"Aardvark Therapeutics, Inc.",NASDAQ,NASDAQ
 AASE,AASE,Agassi Sports Entertainment Corp.,NASDAQ,NASDAQ
+AATD,AATD,"Serapha Bio, Inc.",NASDAQ,NASDAQ
 ABAT,ABAT,American Battery Technology Company,NASDAQ,NASDAQ
 ABCL,ABCL,AbCellera Biologics Inc.,NASDAQ,NASDAQ
 ABEO,ABEO,Abeona Therapeutics Inc.,NASDAQ,NASDAQ
@@ -483,7 +484,6 @@ BNTX,BNTX,BioNTech SE,NASDAQ,NASDAQ
 BODI,BODI,"The Beachbody Company, Inc.",NASDAQ,NASDAQ
 BOF,BOF,BranchOut Food Inc.,NASDAQ,NASDAQ
 BOKF,BOKF,BOK Financial Corporation,NASDAQ,NASDAQ
-BOLD,BOLD,"Boundless Bio, Inc.",NASDAQ,NASDAQ
 BOLT,BOLT,"Bolt Biotherapeutics, Inc.",NASDAQ,NASDAQ
 BON,BON,Bon Natural Life Limited,NASDAQ,NASDAQ
 BOOM,BOOM,DMC Global Inc.,NASDAQ,NASDAQ
@@ -802,7 +802,6 @@ CRE,CRE,Cre8 Enterprise Limited,NASDAQ,NASDAQ
 CRESY,CRESY,Cresud S.A.C.I.F. y A.,NASDAQ,NASDAQ
 CREX,CREX,"Creative Realities, Inc.",NASDAQ,NASDAQ
 CRGO,CRGO,Freightos Limited,NASDAQ,NASDAQ
-CRIS,CRIS,"Curis, Inc.",NASDAQ,NASDAQ
 CRMD,CRMD,CorMedix Inc.,NASDAQ,NASDAQ
 CRML,CRML,Critical Metals Corp.,NASDAQ,NASDAQ
 CRMN,CRMN,Skyline Builders Group Holding Limited,NASDAQ,NASDAQ
@@ -1038,6 +1037,7 @@ EML,EML,Eastern Company (The),NASDAQ,NASDAQ
 EMPD,EMPD,Empery Digital Inc.,NASDAQ,NASDAQ
 ENGN,ENGN,enGene Therapeutics Inc.,NASDAQ,NASDAQ
 ENGS,ENGS,Energys Group Limited,NASDAQ,NASDAQ
+ENGY,ENGY,"Expion Energy, Inc.",NASDAQ,NASDAQ
 ENLT,ENLT,Enlight Renewable Energy Ltd.,NASDAQ,NASDAQ
 ENLV,ENLV,Enlivex Ltd.,NASDAQ,NASDAQ
 ENPH,ENPH,"Enphase Energy, Inc.",NASDAQ,NASDAQ
@@ -1813,7 +1813,6 @@ LASE,LASE,LASE Corp.,NASDAQ,NASDAQ
 LASR,LASR,"nLIGHT, Inc.",NASDAQ,NASDAQ
 LATA,LATA,Galata Acquisition Corp. II,NASDAQ,NASDAQ
 LAUR,LAUR,"Laureate Education, Inc.",NASDAQ,NASDAQ
-LAWR,LAWR,"Robot Consulting Co., Ltd.",NASDAQ,NASDAQ
 LBGJ,LBGJ,Li Bang International Corporation Inc.,NASDAQ,NASDAQ
 LBRX,LBRX,LB Pharmaceuticals Inc,NASDAQ,NASDAQ
 LBTYA,LBTYA,Liberty Global Ltd.,NASDAQ,NASDAQ
@@ -1909,7 +1908,6 @@ LPTH,LPTH,"LightPath Technologies, Inc.",NASDAQ,NASDAQ
 LQDA,LQDA,Liquidia Corporation,NASDAQ,NASDAQ
 LQDT,LQDT,"Liquidity Services, Inc.",NASDAQ,NASDAQ
 LRCX,LRCX,Lam Research Corporation,NASDAQ,NASDAQ
-LRE,LRE,"Lead Real Estate Co., Ltd",NASDAQ,NASDAQ
 LRMR,LRMR,"Larimar Therapeutics, Inc.",NASDAQ,NASDAQ
 LSAK,LSAK,"Lesaka Technologies, Inc.",NASDAQ,NASDAQ
 LSBK,LSBK,"Lake Shore Bancorp, Inc.",NASDAQ,NASDAQ
@@ -2039,7 +2037,6 @@ MKDW,MKDW,MKDWELL Tech Inc.,NASDAQ,NASDAQ
 MKLY,MKLY,McKinley Acquisition Corporation,NASDAQ,NASDAQ
 MKSI,MKSI,MKS Inc.,NASDAQ,NASDAQ
 MKTW,MKTW,"MarketWise, Inc.",NASDAQ,NASDAQ
-MKTX,MKTX,"MarketAxess Holdings, Inc.",NASDAQ,NASDAQ
 MKZR,MKZR,"MacKenzie Realty Capital, Inc.",NASDAQ,NASDAQ
 MLAA,MLAA,Mountain Lake Acquisition Corp. II,NASDAQ,NASDAQ
 MLAB,MLAB,"Mesa Laboratories, Inc.",NASDAQ,NASDAQ
@@ -2204,7 +2201,7 @@ NICM,NICM,Nicola Mining Inc.,NASDAQ,NASDAQ
 NIKI,NIKI,"Niki BioSolutions, Inc.",NASDAQ,NASDAQ
 NIPG,NIPG,NIP Group Inc.,NASDAQ,NASDAQ
 NIU,NIU,Niu Technologies,NASDAQ,NASDAQ
-NIVF,NIVF,NewGenIvf Group Limited,NASDAQ,NASDAQ
+NIVF,NIVF,NewGen Global Limited,NASDAQ,NASDAQ
 NIXX,NIXX,"Nixxy, Inc.",NASDAQ,NASDAQ
 NKLR,NKLR,Terra Innovatum Global N.V.,NASDAQ,NASDAQ
 NKSH,NKSH,"National Bankshares, Inc.",NASDAQ,NASDAQ
@@ -3497,7 +3494,6 @@ XNET,XNET,Xunlei Limited,NASDAQ,NASDAQ
 XOS,XOS,"Xos, Inc.",NASDAQ,NASDAQ
 XP,XP,XP Inc.,NASDAQ,NASDAQ
 XPEL,XPEL,"XPEL, Inc.",NASDAQ,NASDAQ
-XPON,XPON,"Expion Energy, Inc.",NASDAQ,NASDAQ
 XRAY,XRAY,DENTSPLY SIRONA Inc.,NASDAQ,NASDAQ
 XRPN,XRPN,Evernorth Holdings Inc.,NASDAQ,NASDAQ
 XRTX,XRTX,XORTX Therapeutics Inc.,NASDAQ,NASDAQ
@@ -4024,7 +4020,6 @@ CHD,CHD,"Church & Dwight Company, Inc.",NYSE,NYSE
 CHE,CHE,Chemed Corp,NYSE,NYSE
 CHGG,CHGG,"Chegg, Inc.",NYSE,NYSE
 CHH,CHH,"Choice Hotels International, Inc.",NYSE,NYSE
-CHMI,CHMI,Cherry Hill Mortgage Investment Corporation,NYSE,NYSE
 CHOW,CHOW,ChowChow Cloud International Holdings Limited,NYSE American,NYSE American
 CHPT,CHPT,"ChargePoint Holdings, Inc.",NYSE,NYSE
 CHT,CHT,"Chunghwa Telecom Co., Ltd.",NYSE,NYSE
@@ -5211,6 +5206,7 @@ NTH,NTH,"Nth Cycle Holdings, Inc.",NYSE,NYSE
 NTIP,NTIP,"Network-1 Technologies, Inc.",NYSE American,NYSE American
 NTR,NTR,Nutrien Ltd. Common Shares,NYSE,NYSE
 NTST,NTST,NetSTREIT Corp.,NYSE,NYSE
+NTZ,NTZ,Natuzzi S.p.A. American Depositary Shares (each ,NYSE,NYSE
 NU,NU,Nu Holdings Ltd.,NYSE,NYSE
 NUE,NUE,Nucor Corporation,NYSE,NYSE
 NUS,NUS,"Nu Skin Enterprises, Inc.",NYSE,NYSE
@@ -5704,7 +5700,7 @@ SRG,SRG,Seritage Growth Properties,NYSE,NYSE
 SRI,SRI,"Stoneridge, Inc.",NYSE,NYSE
 SRJN,SRJN,Spire Inc. 6.375% Junior Subordinated Notes due ,NYSE,NYSE
 SRL,SRL,Scully Royalty Ltd.,NYSE,NYSE
-SRV,SRV,NXG Cushing Midstream Energy Fund Common Shares ,NYSE,NYSE
+SRV,SRV,NXG Cushing Energy Infrastructure Fund Common Sh,NYSE,NYSE
 SRXH,SRXH,SRX Global Inc.,NYSE American,NYSE American
 SSB,SSB,SouthState Bank Corporation,NYSE,NYSE
 SSD,SSD,"Simpson Manufacturing Company, Inc.",NYSE,NYSE
