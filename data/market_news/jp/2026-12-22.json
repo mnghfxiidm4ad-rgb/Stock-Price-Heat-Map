@@ -1,0 +1,42 @@
+{
+  "market": "JP",
+  "date": "2026-12-22",
+  "indices": {
+    "primary": {
+      "name": "日経平均",
+      "close": "61,013.60",
+      "change": "-0.69%"
+    },
+    "secondary": {
+      "name": "TOPIX（ETF）",
+      "close": "412.30",
+      "change": "+1.98%"
+    },
+    "sub": {
+      "name": "ドル/円 (USD/JPY)",
+      "value": "161.63",
+      "change": "-0.06"
+    }
+  },
+  "top_sectors": [
+    "自動車・輸送機",
+    "不動産"
+  ],
+  "bottom_sectors": [
+    "食品"
+  ],
+  "news_bullets": [
+    "上場インデックスファンド東証ＲＥＩＴ高利回り３０[608A]：2026年11月期（2026年7月17日～2026年11月8日）決算短信 2026年12月22日(適時開示) ：日経会社情報DIGITAL。",
+    "ＳＭＤＡＭ 東証ＲＥＩＴ指数上場投信[1398]：投資信託約款の一部変更に関するお知らせ 2026年12月22日(適時開示) ：日経会社情報DIGITAL。",
+    "【FX】12/22 ドル円のクリスマス相場！原油高と薄商いによる急変に警戒 ｜為替市場ニュースの振り返り、今日の見通し。",
+    "日経平均は前日比-0.69%の61,013.60円で下落して取引を終えた。"
+  ],
+  "source_urls": [
+    "https://news.google.com/rss/articles/CBMiakFVX3lxTE5pa0FmWTJPR3RIVlpzTDUybU1xV3RHUVVIU0g5Uk9BRzE3aHBxNWVfWnRhLUlCaHlvczNEb3dIVzNodjlDYlBCZUxPMkZDY3hOc2lIN2JQVzAtb3ZyQXJFWFpqdXRjUU9OeWc?oc=5",
+    "https://news.google.com/rss/articles/CBMiakFVX3lxTE8yMUVxc2VQTWFMMDg0RERkZ29BSnFXbGNYUlhkeTN2OXQ2aHZZVFZ1S2VtcE1Sa0ZWQzI4S3BHSzBXNVFsLTBrUGxsRk8xdVo4MnAwYk5xMUxwenNXb2tCTnNfTDEta1R2NFE?oc=5",
+    "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5ydnVEX2FyaDRPLTl6djBrUEN1QVdaN3hSSlB4anVwTk9oMFJFQmlOSWpBZmxXLVo1QmZ5d0dmalRfblNXZmpOai14RWpzN2lrLVh6NEJsckVoN1FIcXFfLWtzMA?oc=5"
+  ],
+  "generated_at": "2026-12-22T14:44:08+00:00",
+  "mode": "daily",
+  "trading_day": true
+}
