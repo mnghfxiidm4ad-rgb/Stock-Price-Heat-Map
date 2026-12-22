@@ -1,0 +1,42 @@
+{
+  "market": "US",
+  "date": "2026-12-21",
+  "indices": {
+    "primary": {
+      "name": "S&P 500",
+      "close": "7,349.16",
+      "change": "+0.66%"
+    },
+    "secondary": {
+      "name": "NASDAQ",
+      "close": "25,017.28",
+      "change": "+0.52%"
+    },
+    "tertiary": {
+      "name": "NYダウ",
+      "close": "49,799.83",
+      "change": "+0.45%"
+    },
+    "sub": {
+      "name": "米10年債利回り",
+      "value": "5.01%",
+      "change": "+0.03"
+    }
+  },
+  "top_sectors": [],
+  "bottom_sectors": [],
+  "news_bullets": [
+    "海外メディアは「Dow Adds 225, Nasdaq Climbs 129, S&P 500 Gains 48」と伝えた。",
+    "海外メディアは「Stock Market Today: Dow Jones, S&P 500 Futures Rise After Trump Calls for 3-Point Fed Rate Cut — NVDA, AN」と伝えた。",
+    "海外メディアは「Dow Jones, Nasdaq, S&P 500 weekly preview: PCE data could shape year-end rally」と伝えた。",
+    "S&P 500は前日比+0.66%の7,349.16で上昇して取引を終えた。"
+  ],
+  "source_urls": [
+    "https://news.google.com/rss/articles/CBMikgFBVV95cUxPc3g0TWY3ejJPQVlTM0RiVzhIckhMcXRDNnZvWnNxbDFsZWE3d1lkOVZzNEVXTGw5ZWh1aEg0QVdwNjVkNFFoSjBlUGZ0Y1E3WmVzc1JucGlOaDQ0U2EtUkVUZkI2MWpDXzJDZDk2QVVYVWl3eFdvcXh2TThPNVVNc3FqeTBEUzV2bV9TM0FBOVRrZw?oc=5",
+    "https://news.google.com/rss/articles/CBMigAJBVV95cUxNMXlKcDduVXBDT21wOXN1TjRHWGtyVy1OeHRyRUpOaDBiT0FmOXFOM1k1MmxiMTB4NElObE5WMWdhTHdFMGNTdlFGR014X2hvR3VZNlBSaXR2MmE0RTAyTWo5eVdpbVlXa1E5NmdaTXBuV2RYcnhaUjlXZUpCY0RfbHRPUGNfVXkxY0xid2NqeEl4RWRzUWs3V3IxWHRURFFZYTRQaHd1NkFaS3ZQZm8zMVdzQTFwdE0zUEJyeEtxRVJiS09hR2hIV3l2T1h0bHhGQVlLRHJpSUxYVDM0MTJWMy1hcW9WN3g2QnRObjBYWlZTb2lJNlkxcnFwRjE1N0xk?oc=5",
+    "https://news.google.com/rss/articles/CBMiygFBVV95cUxQNTl0VlhjSmtSQ0FtdmkzcThackpuc2duenc3YmY2cVNCVW5idFJIRl83VDJTcC1kVGlpcDBDSFJ3eDlXOWRRcnltdVBXM3pWTHc5UjVkcHNDT2dDa2hzeEZJdnFyc1FQSXlzeG1ZREU4VXRYUEJVOTE2WmVQMENFeEJtSks3WDY5RndVUU1qekdYNW5uTXFUQkQ3NTN0LUh3Y01IX3Q5d1ZuQ3BXOFBiR2I2WHIxcVdwNzNSYk9iREJCMDRfc29nTHVn?oc=5"
+  ],
+  "generated_at": "2026-12-22T02:14:58+00:00",
+  "mode": "daily",
+  "trading_day": true
+}
