@@ -1,0 +1,42 @@
+{
+  "market": "US",
+  "date": "2026-12-22",
+  "indices": {
+    "primary": {
+      "name": "S&P 500",
+      "close": "7,318.07",
+      "change": "-0.42%"
+    },
+    "secondary": {
+      "name": "NASDAQ",
+      "close": "24,745.98",
+      "change": "-1.08%"
+    },
+    "tertiary": {
+      "name": "NYダウ",
+      "close": "49,781.23",
+      "change": "-0.04%"
+    },
+    "sub": {
+      "name": "米10年債利回り",
+      "value": "5.01%",
+      "change": "+0.00"
+    }
+  },
+  "top_sectors": [],
+  "bottom_sectors": [],
+  "news_bullets": [
+    "海外メディアは「Stock market today: Dow, S&P 500, Nasdaq slip as Nvidia leads chip stocks lower」と伝えた。",
+    "海外メディアは「Rising Oil Prices, Treasury Yields Help Stall S&P 500 Santa Rally」と伝えた。",
+    "海外メディアは「S&P 500, Nasdaq open lower as chip export-control bill hits AI trade」と伝えた。",
+    "S&P 500は前日比-0.42%の7,318.07で下落して取引を終えた。"
+  ],
+  "source_urls": [
+    "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-22-dow-sp-500-nasdaq-chip-stocks-090406995.html",
+    "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPRTdnYU5CWWduY1Y0SUozWXpkN19YTGdLZk8tMVlVcUY0c21rNFg3dGtjcDBKSkhuRXMwbnphajVnVVNrVWpHVDNOSTNFc1gxY0N0a0dPTUtUSWhvYkFEVXNuS3NybUwxWW9yWDJ4RThCd3puc0djS1FpVzhnQVZseUJOcHVmTFdpSE9v?oc=5",
+    "https://news.google.com/rss/articles/CBMic0FVX3lxTE5fWWlHdHBuMVY2X1pxaUNTZTlyZDduRHNfcFdMeU5CSTN0aDViZlJoTlk0STRUTkxYanNFMHp0VDRmRW5qVVNMci1oWHAtNjM4cmgzbVMydXpCQU1aelY3OFBWekpjS0d1T21GSzFVNmdjdVU?oc=5"
+  ],
+  "generated_at": "2026-12-23T01:30:16+00:00",
+  "mode": "daily",
+  "trading_day": true
+}
