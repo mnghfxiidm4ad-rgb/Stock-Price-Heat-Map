@@ -1,0 +1,43 @@
+{
+  "market": "JP",
+  "date": "2026-12-23",
+  "indices": {
+    "primary": {
+      "name": "日経平均",
+      "close": "60,196.63",
+      "change": "-2.02%"
+    },
+    "secondary": {
+      "name": "TOPIX（ETF）",
+      "close": "409.50",
+      "change": "-0.68%"
+    },
+    "sub": {
+      "name": "ドル/円 (USD/JPY)",
+      "value": "161.85",
+      "change": "+0.16"
+    }
+  },
+  "top_sectors": [
+    "エネルギー資源",
+    "商社・卸売"
+  ],
+  "bottom_sectors": [
+    "医薬品",
+    "素材・化学"
+  ],
+  "news_bullets": [
+    "日経平均終値816円安 米国の半導体輸出規制を懸念。",
+    "NYダウ、小幅反落し18ドル安 半導体・AI関連の下落が重荷。",
+    "マクロスコープ：日銀利上げ、中小企業に迫る経営の選択 重み増す金利負担。",
+    "日経平均は前日比-2.02%の60,196.63円で下落して取引を終えた。"
+  ],
+  "source_urls": [
+    "https://news.google.com/rss/articles/CBMibEFVX3lxTE1xcTAwQjl1SkFOcHIwcWVVZDhVbzZaRTBqeE9vTkxvdVlQYTVsVDFPZTJUZm5jRkpsc0NnY05CcGlaYUFxUFN2TnE3N19qM0hZbU5CQXlKemZYUTU3YkhLazVvSGN6YXZuT0xzaw?oc=5",
+    "https://news.google.com/rss/articles/CBMibEFVX3lxTE8tRUl0ckQtNEYzQXcxcXFmUkg5cUkzelA2ZUdCVUxOelNwQ0wwUzYtM2g3MHN1UWNNT1pybG9ObDdZaXRJUVhxTURSREU5dWdwNUx1aTBfdHJReEJBMkM4LW9MZUt3Q2x1QUlPdg?oc=5",
+    "https://news.google.com/rss/articles/CBMihgFBVV95cUxPcUtIT1JIMW9CWmExMXlRd0NWZXRMWEdWVlAzc3NKVmZnSVpsU2h6ZUNXRXRFeF9sQ3Q1S2QwZl9TU0lZcVhpc2ZQQzV5bjFvZkIzSGd2aW1jOEpmS3ZhNWxiQ25EdVhSNXRjcTZULXdzbUtsMmNjb3VVcXZMdWtlVGhqdm5qUQ?oc=5"
+  ],
+  "generated_at": "2026-12-23T14:33:20+00:00",
+  "mode": "daily",
+  "trading_day": true
+}
