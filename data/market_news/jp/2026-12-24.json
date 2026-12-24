@@ -1,0 +1,43 @@
+{
+  "market": "JP",
+  "date": "2026-12-24",
+  "indices": {
+    "primary": {
+      "name": "日経平均",
+      "close": "60,615.39",
+      "change": "+0.70%"
+    },
+    "secondary": {
+      "name": "TOPIX（ETF）",
+      "close": "412.90",
+      "change": "+0.83%"
+    },
+    "sub": {
+      "name": "ドル/円 (USD/JPY)",
+      "value": "161.85",
+      "change": "+0.24"
+    }
+  },
+  "top_sectors": [
+    "銀行",
+    "素材・化学"
+  ],
+  "bottom_sectors": [
+    "小売",
+    "エネルギー資源"
+  ],
+  "news_bullets": [
+    "今日のFX予想： 米PCEでドル円162円接近 植田日銀総裁講演に注目 2026/12/24。",
+    "植田和男日銀総裁、AI動向「利上げペース検討の重要な点検ポイント」。",
+    "植田日銀総裁 AI動向は、利上げ時期やペースの検討において重要な点検ポイント。",
+    "日経平均は前日比+0.70%の60,615.39円で上昇して取引を終えた。"
+  ],
+  "source_urls": [
+    "https://news.google.com/rss/articles/CBMiY0FVX3lxTE11MkpzNVZ4bDFmQ2pjbkdkQ200RUMzeF9oLUd1MVB4c2pjWmdQenFPQkhQRVJ0YzlVLWRDdWVzSGNxMU9KQ29MXzZySlZhRXljVVR2SlpBSHc4cFBNX2VUYnBBVQ?oc=5",
+    "https://news.google.com/rss/articles/CBMibEFVX3lxTE1laEhCTzFhdk1RWGswQTFKWk1HQVJlUm9UbWN3T05xbGxhaVVxdTJ6VXFtR3F2STJfU2l5TmJoYUJnUUZUWmdxeUlRZXNtS1Bhb1o2bHh6Y3BuMHhad1BHNlk5WHh5cllfQTZTMg?oc=5",
+    "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBVcDZEZUVSRmZUd3R2dVlvOEdwSEdERlBHdmtFaFBOVHhhNUVVMndoTmg0M0ZkZGo1b0tsOG9zWmZoS0lmTzB3OQ?oc=5"
+  ],
+  "generated_at": "2026-12-24T14:33:35+00:00",
+  "mode": "daily",
+  "trading_day": true
+}
