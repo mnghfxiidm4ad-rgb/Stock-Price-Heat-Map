@@ -1,0 +1,47 @@
+{
+  "market": "US",
+  "date": "2026-12-23",
+  "indices": {
+    "primary": {
+      "name": "S&P 500",
+      "close": "7,378.44",
+      "change": "+0.40%"
+    },
+    "secondary": {
+      "name": "NASDAQ",
+      "close": "25,028.96",
+      "change": "+0.05%"
+    },
+    "tertiary": {
+      "name": "NYダウ",
+      "close": "50,106.46",
+      "change": "+0.62%"
+    },
+    "sub": {
+      "name": "米10年債利回り",
+      "value": "5.03%",
+      "change": "+0.02"
+    }
+  },
+  "top_sectors": [
+    "エネルギー",
+    "不動産"
+  ],
+  "bottom_sectors": [
+    "情報技術"
+  ],
+  "news_bullets": [
+    "海外メディアは「Nasdaq 100 and S&P 500: PCE Inflation Report Puts January Fed Hike Bets to the Test」と伝えた。",
+    "海外メディアは「Stock Market Today: Dow, S&P 500 and Nasdaq 100 Futures Rise Ahead of PCE Inflation Data — SPCX, ANT, KOD」と伝えた。",
+    "海外メディアは「Nvidia Now Trades at 15 Times Earnings, Below the S&P 500. Is It a No-Brainer Buy?」と伝えた。",
+    "S&P 500は前日比+0.40%の7,378.44で上昇して取引を終えた。"
+  ],
+  "source_urls": [
+    "https://news.google.com/rss/articles/CBMizAFBVV95cUxOY2s4ZXdmMjJpYTUtX0FkVS1qVXpHM1A5cE9leU1jS0RWRGc5dUJ5SkNlSUlMUkpxUUNON09VaWFPeWxMQzJkMlUzQ0djdG5ycmdnVkRxZTFYNlJqaW5wVjVaSWctLVgwUHZZSGE0em40R1pTVzQ1QnVwWXlZQmx6OFh5c3lOeHN0OGV4T3J5TFNJNzBhTm1NMFJlLW5PVlQwX0hYa1lBU2JhWThuck4wc1pfUXBmcmFpR2VveF9Vcy15WUoxbXBuZkx0THY?oc=5",
+    "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNeHllNGE2dmNsRndrYUt5RENaWjFQNndLak4tWVpZMGZOSEtmVzZ2UXhwMFA5bzVidHVKSmE3TTQxcFZBaklBUWtOQXhTTlFkVDlVaXFrOU1obElSVXAzQlZDTjlwV2NfZkJ0SkpoLURpQzR2V3JxVkFuVGF5aHduN2RLMUNwbFNRWXdKSnp6S2dxY01GeEg0bS12bExMVFZydDJiRnEtX2l4WnNVRkRJam1jd045Q2dGRVIwc3hmdDkwRHpFVDRvNVRONkxEanZ5RmE2Wld3TU9ZZ3p1VnhuQ09QWHY?oc=5",
+    "https://news.google.com/rss/articles/CBMixAFBVV95cUxNcnNfYkdvWldzdl9NV0wzQnZGb0tNdkQyNFNsYzgzZW5XSWRLV2trWjgtRFE3OXV4X1BkUk96amN6NkdGZl9lY3hxT1Qxdlp4aTVxR1hPcEpWV2Q5bDduZWJJbWRYaUdTN2FSTlB0SFRqcTQ5cmpSSkJfeWxpdG9TNXR2UFlkX1NCNUNIbDV5Umd6WGVpSTZrUEI4WmpLengya2JCdUJabUZYck5YVTE4RkJDSkZwU3c4WlpnXzdVNTMtdzdi?oc=5"
+  ],
+  "generated_at": "2026-12-24T00:32:01+00:00",
+  "mode": "daily",
+  "trading_day": true
+}
