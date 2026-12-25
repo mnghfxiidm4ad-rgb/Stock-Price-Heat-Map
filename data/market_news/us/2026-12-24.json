@@ -1,0 +1,48 @@
+{
+  "market": "US",
+  "date": "2026-12-24",
+  "indices": {
+    "primary": {
+      "name": "S&P 500",
+      "close": "7,430.93",
+      "change": "+0.71%"
+    },
+    "secondary": {
+      "name": "NASDAQ",
+      "close": "25,187.15",
+      "change": "+0.63%"
+    },
+    "tertiary": {
+      "name": "NYダウ",
+      "close": "50,539.15",
+      "change": "+0.86%"
+    },
+    "sub": {
+      "name": "米10年債利回り",
+      "value": "5.03%",
+      "change": "+0.00"
+    }
+  },
+  "top_sectors": [
+    "コミュニケーション・サービス",
+    "不動産"
+  ],
+  "bottom_sectors": [
+    "一般消費財",
+    "情報技術"
+  ],
+  "news_bullets": [
+    "海外メディアは「Nvidia Now Trades at 15 Times Earnings, Below the S&P 500. Is It a No-Brainer Buy?」と伝えた。",
+    "海外メディアは「Osaic Strategist Sees 10-15% S&P 500 Gain in 2027, Says Two More Fed Hikes Would Force a Rethink」と伝えた。",
+    "海外メディアは「Stock market today: Dow, S&P 500 enjoy second straight weekly gain, Nasdaq rises as tech optimism fuels Santa Claus rally」と伝えた。",
+    "S&P 500は前日比+0.71%の7,430.93で上昇して取引を終えた。"
+  ],
+  "source_urls": [
+    "https://news.google.com/rss/articles/CBMinwFBVV95cUxQYWZCZFJDWUFtVUFINTBlWkdfX2tIYnVIci1jZWROOW1YbGJYdFVsaV9mdzd4ZnJDUG5pOGxPbUd5ckgtaDA4UDVNYUpkcGZwQTJFMElGZTlHVEZWOHBmd3V3RjBMWjZxaG1Gc01wNDcwSXlkdlc2cnFRWl9FZFEwdWlkZEcwMVJiaTZFMlo5QVhvTEo2bDZETkh0cFVoLVk?oc=5",
+    "https://news.google.com/rss/articles/CBMidkFVX3lxTFBxMFNWVGZ2aGUwSEE3ZnFiV05Id0ZSSG41bkx4ZEt2bXpqZWdKTk1pNmxTaTRRRVRUZVNLYlctdHJRRmFkSWt4eEVObkw5RnFhOFlkLUhHVGVTLUJiZVdwSi01ZlY4Q3VSbzR4Vzl3QXNIT2s2UWc?oc=5",
+    "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-24-dow-sp-500-nasdaq-santa-claus-rally-121804405.html"
+  ],
+  "generated_at": "2026-12-25T00:25:10+00:00",
+  "mode": "daily",
+  "trading_day": true
+}
