@@ -1,0 +1,43 @@
+{
+  "market": "JP",
+  "date": "2026-12-25",
+  "indices": {
+    "primary": {
+      "name": "日経平均",
+      "close": "60,245.04",
+      "change": "-0.61%"
+    },
+    "secondary": {
+      "name": "TOPIX（ETF）",
+      "close": "411.20",
+      "change": "-0.41%"
+    },
+    "sub": {
+      "name": "ドル/円 (USD/JPY)",
+      "value": "161.80",
+      "change": "-0.01"
+    }
+  },
+  "top_sectors": [
+    "エネルギー資源",
+    "食品"
+  ],
+  "bottom_sectors": [
+    "建設・資材",
+    "電機・精密"
+  ],
+  "news_bullets": [
+    "グローバルＸ 半導体・トップ１０－日本株式 ＥＴＦ[282A]：2026年11月期（2026年5月11日～2026年11月10日）決算短信 2026年12月25日(適時開示) ：日経会社情報DIGITAL。",
+    "三菱製鋼[5632]：「日経・東証IRフェアin大阪」出展のお知らせ 2026年12月25日(適時開示) ：日経会社情報DIGITAL。",
+    "東証反落、終値は370円安 半導体関連銘柄が売られる（共同通信）。",
+    "日経平均は前日比-0.61%の60,245.04円で下落して取引を終えた。"
+  ],
+  "source_urls": [
+    "https://news.google.com/rss/articles/CBMiakFVX3lxTE0yRzJqeG9XWE90dmE1bWpvQUstNnRjdGdIaUdpcUVSRW5WTEdJN2Y5ekdINEdXTU5wOUxLSEYwOU9BV003TGxzczFHM1BGOHo4d3E1bUpGLTVaODJtcDZWVm9HREQ0LXJCOGc?oc=5",
+    "https://news.google.com/rss/articles/CBMiakFVX3lxTE4tN3ZmUUM1SXVCSTR6ano0VHNxUDQ2Sm93WHlLR29WcHFFcUZUUVk0SVprUzhOZjk0Mk9GTFFxeDdmLUhrRl9jNjFjaEhocG0tSnRFZU5PbzRkd3dKcHZGcFg3enl5T1dXUnc?oc=5",
+    "https://news.google.com/rss/articles/CBMif0FVX3lxTE1uUjUtVHNycWhmeXVVTHNiU2JaM29rWjVWM0dsbDFXRHhmSzB3UHdxcWkyUE1sTDk5VnE5VW1aNVdmWVotYVBteUtBaldxeWg0dXZCSHc4cEV6TjJKZHM5emdZbF9yY1l6SzJ6UHVOWFZvMXRGWE9naEY5a0F2WFU?oc=5"
+  ],
+  "generated_at": "2026-12-25T14:27:19+00:00",
+  "mode": "daily",
+  "trading_day": true
+}
