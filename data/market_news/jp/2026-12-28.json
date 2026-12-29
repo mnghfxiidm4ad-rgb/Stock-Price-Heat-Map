@@ -1,0 +1,43 @@
+{
+  "market": "JP",
+  "date": "2026-12-28",
+  "indices": {
+    "primary": {
+      "name": "日経平均",
+      "close": "59,947.27",
+      "change": "-0.49%"
+    },
+    "secondary": {
+      "name": "TOPIX（ETF）",
+      "close": "412.50",
+      "change": "+0.32%"
+    },
+    "sub": {
+      "name": "ドル/円 (USD/JPY)",
+      "value": "161.91",
+      "change": "+0.10"
+    }
+  },
+  "top_sectors": [
+    "情報・通信業",
+    "不動産業"
+  ],
+  "bottom_sectors": [
+    "銀行業",
+    "電気機器"
+  ],
+  "news_bullets": [
+    "東証大引け 日経平均は続落、6万円割れ 米半導体輸出規制を懸念。",
+    "東証前引け 日経平均は続落 半導体の不透明感継続、先物主導で上げる場面も。",
+    "日銀利上げ継続に意欲「引き締めまで相当な距離」 12月会合で意見。",
+    "日経平均は前日比-0.49%の59,947.27円で下落して取引を終えた。"
+  ],
+  "source_urls": [
+    "https://news.google.com/rss/articles/CBMibEFVX3lxTE5nWHZzMkZsU3BkTUtDSTdLcHNSWV9SdDJ2eWFuTHBQYXBSUWp0SEtuejhqUmNlNGI0cGplTGh1MUxBZXB6T25uXzlLamZOdExPYlpTTVhjaFZ6a3pkMFJib0Y0TTlENXRrVGFOWA?oc=5",
+    "https://news.google.com/rss/articles/CBMibEFVX3lxTE5pczZxeHBZd0F5bE9XdGctOXRQMHg5b24wbV9HOGdKemxvdU05eFlDcC05cy05d3VpTFFJMmRwVE04QjZBZE95c2FoemRPamNOazRnbzFsOTVhMnNINXV4NkVYbmhSQlpibV9TNg?oc=5",
+    "https://news.google.com/rss/articles/CBMibEFVX3lxTE9TaUFjNmlfWGN6dlVJVk04bUVsb3Y0c25oRGVDc3lva0VIU0VvNGl6Q3V5LVVFTWFmQlpEWkZxWC1EMkFCUUJBREk0b2pENVhJZGFTTlZBaEU4RC1KbzUtVVRWeVVmRFQwNENZXw?oc=5"
+  ],
+  "generated_at": "2026-12-29T15:32:55+00:00",
+  "mode": "daily",
+  "trading_day": true
+}
