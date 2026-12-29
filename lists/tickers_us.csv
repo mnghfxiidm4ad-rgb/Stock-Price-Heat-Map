@@ -188,6 +188,7 @@ AMAN,AMAN,Amanat Acquisition Corp,NASDAQ,NASDAQ
 AMAT,AMAT,"Applied Materials, Inc.",NASDAQ,NASDAQ
 AMBA,AMBA,"Ambarella, Inc.",NASDAQ,NASDAQ
 AMBR,AMBR,Amber International Holding Limited,NASDAQ,NASDAQ
+AMBX,AMBX,"Ambros Therapeutics, Inc.",NASDAQ,NASDAQ
 AMCI,AMCI,AMC Robotics Corporation,NASDAQ,NASDAQ
 AMCX,AMCX,AMC Global Media Inc.,NASDAQ,NASDAQ
 AMD,AMD,"Advanced Micro Devices, Inc.",NASDAQ,NASDAQ
@@ -357,6 +358,7 @@ AWRE,AWRE,"Aware, Inc.",NASDAQ,NASDAQ
 AXG,AXG,Solowin Holdings,NASDAQ,NASDAQ
 AXGN,AXGN,"Axogen, Inc.",NASDAQ,NASDAQ
 AXIN,AXIN,Axiom Intelligence Acquisition Corp 1,NASDAQ,NASDAQ
+AXMVV,AXMVV,"Axiom Solutions International, Inc.",NASDAQ,NASDAQ
 AXNX,AXNX,Axonex AI Group Limited,NASDAQ,NASDAQ
 AXON,AXON,"Axon Enterprise, Inc.",NASDAQ,NASDAQ
 AXSM,AXSM,"Axsome Therapeutics, Inc.",NASDAQ,NASDAQ
@@ -1009,6 +1011,7 @@ EH,EH,EHang Holdings Limited,NASDAQ,NASDAQ
 EHGO,EHGO,Eshallgo International Inc,NASDAQ,NASDAQ
 EHLD,EHLD,Euroholdings Ltd.,NASDAQ,NASDAQ
 EHTH,EHTH,"eHealth, Inc.",NASDAQ,NASDAQ
+EIGQ,EIGQ,"EigenQ Holdings, Inc.",NASDAQ,NASDAQ
 EIKN,EIKN,"Eikon Therapeutics, Inc.",NASDAQ,NASDAQ
 EJH,EJH,E-Home Household Service Holdings Limited,NASDAQ,NASDAQ
 ELAB,ELAB,PMGC Holdings Inc.,NASDAQ,NASDAQ
@@ -1118,7 +1121,6 @@ FBIO,FBIO,"Fortress Biotech, Inc.",NASDAQ,NASDAQ
 FBIOP,FBIOP,"Fortress Biotech, Inc.",NASDAQ,NASDAQ
 FBIZ,FBIZ,"First Business Financial Services, Inc.",NASDAQ,NASDAQ
 FBLA,FBLA,"FB Bancorp, Inc.",NASDAQ,NASDAQ
-FBLG,FBLG,"FibroBiologics, Inc.",NASDAQ,NASDAQ
 FBLL,FBLL,Football Manager SPAC Inc.,NASDAQ,NASDAQ
 FBNC,FBNC,First Bancorp,NASDAQ,NASDAQ
 FBYD,FBYD,"Falcon's Beyond Global, Inc.",NASDAQ,NASDAQ
@@ -1182,6 +1184,7 @@ FJDI,FJDI,ARC Group Securities Acquisition I,NASDAQ,NASDAQ
 FKWL,FKWL,Franklin Wireless Corp.,NASDAQ,NASDAQ
 FLD,FLD,"Fold Holdings, Inc.",NASDAQ,NASDAQ
 FLEX,FLEX,Flex Ltd.,NASDAQ,NASDAQ
+FLEXV,FLEXV,Flex Ltd.,NASDAQ,NASDAQ
 FLGT,FLGT,"Fulgent Genetics, Inc.",NASDAQ,NASDAQ
 FLL,FLL,"Full House Resorts, Inc.",NASDAQ,NASDAQ
 FLNA,FLNA,"Filana Therapeutics, Inc.",NASDAQ,NASDAQ
@@ -1495,7 +1498,6 @@ HOPE,HOPE,"Hope Bancorp, Inc.",NASDAQ,NASDAQ
 HOUR,HOUR,"Hour Loop, Inc.",NASDAQ,NASDAQ
 HOVNP,HOVNP,Hovnanian Enterprises Inc,NASDAQ,NASDAQ
 HOVR,HOVR,New Horizon Aircraft Ltd.,NASDAQ,NASDAQ
-HOWL,HOWL,"Werewolf Therapeutics, Inc.",NASDAQ,NASDAQ
 HPAI,HPAI,Helport AI Limited,NASDAQ,NASDAQ
 HPK,HPK,"HighPeak Energy, Inc.",NASDAQ,NASDAQ
 HQ,HQ,Horizon Quantum Holdings Ltd.,NASDAQ,NASDAQ
@@ -1511,10 +1513,10 @@ HSDT,HSDT,Solana Company,NASDAQ,NASDAQ
 HSIC,HSIC,"Henry Schein, Inc.",NASDAQ,NASDAQ
 HST,HST,"Host Hotels & Resorts, Inc.",NASDAQ,NASDAQ
 HSTM,HSTM,"HealthStream, Inc.",NASDAQ,NASDAQ
-HTCO,HTCO,High-Trend International Group,NASDAQ,NASDAQ
 HTCR,HTCR,"Heartcore Enterprises, Inc.",NASDAQ,NASDAQ
 HTFL,HTFL,"Heartflow, Inc.",NASDAQ,NASDAQ
 HTHT,HTHT,H World Group Limited,NASDAQ,NASDAQ
+HTI,HTI,High-Trend International Group,NASDAQ,NASDAQ
 HTLD,HTLD,"Heartland Express, Inc.",NASDAQ,NASDAQ
 HTLM,HTLM,HomesToLife Ltd,NASDAQ,NASDAQ
 HTO,HTO,H2O America,NASDAQ,NASDAQ
@@ -2110,6 +2112,7 @@ MTRI,MTRI,"Mentari Therapeutics, Inc.",NASDAQ,NASDAQ
 MTRX,MTRX,Matrix Service Company,NASDAQ,NASDAQ
 MTSI,MTSI,"MACOM Technology Solutions Holdings, Inc.",NASDAQ,NASDAQ
 MTVA,MTVA,MetaVia Inc.,NASDAQ,NASDAQ
+MTXL,MTXL,"Eos SENOLYTIX, Inc.",NASDAQ,NASDAQ
 MU,MU,"Micron Technology, Inc.",NASDAQ,NASDAQ
 MUZE,MUZE,Muzero Acquisition Corp,NASDAQ,NASDAQ
 MVBF,MVBF,MVB Financial Corp.,NASDAQ,NASDAQ
@@ -2601,7 +2604,6 @@ PTON,PTON,"Peloton Interactive, Inc.",NASDAQ,NASDAQ
 PTOR,PTOR,Praetorian Acquisition Corp.,NASDAQ,NASDAQ
 PTRN,PTRN,Pattern Group Inc.,NASDAQ,NASDAQ
 PUBM,PUBM,"PubMatic, Inc.",NASDAQ,NASDAQ
-PULM,PULM,"Pulmatrix, Inc.",NASDAQ,NASDAQ
 PURR,PURR,Hyperliquid Strategies Inc,NASDAQ,NASDAQ
 PUSA,PUSA,Powerus Corporation,NASDAQ,NASDAQ
 PVLA,PVLA,"Palvella Therapeutics, Inc.",NASDAQ,NASDAQ
@@ -2785,7 +2787,6 @@ RVSB,RVSB,Riverview Bancorp Inc,NASDAQ,NASDAQ
 RVSN,RVSN,Rail Vision Ltd.,NASDAQ,NASDAQ
 RWAY,RWAY,Runway Growth Finance Corp.,NASDAQ,NASDAQ
 RWAYI,RWAYI,Runway Growth Finance Corp.,NASDAQ,NASDAQ
-RWAYL,RWAYL,Runway Growth Finance Corp.,NASDAQ,NASDAQ
 RWAYM,RWAYM,Runway Growth Finance Corp.,NASDAQ,NASDAQ
 RXRX,RXRX,"Recursion Pharmaceuticals, Inc.",NASDAQ,NASDAQ
 RXST,RXST,"RxSight, Inc.",NASDAQ,NASDAQ
@@ -2942,7 +2943,6 @@ SMMT,SMMT,Summit Therapeutics Inc.,NASDAQ,NASDAQ
 SMPL,SMPL,The Simply Good Foods Company,NASDAQ,NASDAQ
 SMSI,SMSI,"Smith Micro Software, Inc.",NASDAQ,NASDAQ
 SMTC,SMTC,Semtech Corporation,NASDAQ,NASDAQ
-SMTI,SMTI,Sanara MedTech Inc.,NASDAQ,NASDAQ
 SMTK,SMTK,"SmartKem, Inc.",NASDAQ,NASDAQ
 SMX,SMX,SMX (Security Matters) Public Limited Company,NASDAQ,NASDAQ
 SMXT,SMXT,Solarmax Technology Inc.,NASDAQ,NASDAQ
@@ -3053,7 +3053,6 @@ SUPN,SUPN,"Supernus, Inc.",NASDAQ,NASDAQ
 SUPX,SUPX,SuperX AI Technology Limited,NASDAQ,NASDAQ
 SURG,SURG,"SurgePays, Inc.",NASDAQ,NASDAQ
 SVA,SVA,"Sinovac Biotech, Ltd.",NASDAQ,NASDAQ
-SVAQ,SVAQ,Silicon Valley Acquisition Corp.,NASDAQ,NASDAQ
 SVC,SVC,Service Properties Trust,NASDAQ,NASDAQ
 SVCC,SVCC,Stellar V Capital Corp.,NASDAQ,NASDAQ
 SVCO,SVCO,"Silvaco Group, Inc.",NASDAQ,NASDAQ
@@ -3272,7 +3271,6 @@ UONEK,UONEK,"Urban One, Inc.",NASDAQ,NASDAQ
 UPB,UPB,"Upstream Bio, Inc.",NASDAQ,NASDAQ
 UPBD,UPBD,"Upbound Group, Inc.",NASDAQ,NASDAQ
 UPC,UPC,Universe Pharmaceuticals Inc,NASDAQ,NASDAQ
-UPLD,UPLD,"Upland Software, Inc.",NASDAQ,NASDAQ
 UPST,UPST,"Upstart Holdings, Inc.",NASDAQ,NASDAQ
 UPWK,UPWK,Upwork Inc.,NASDAQ,NASDAQ
 UPXI,UPXI,"Upexi, Inc.",NASDAQ,NASDAQ
@@ -3359,7 +3357,6 @@ VRCA,VRCA,Verrica Pharmaceuticals Inc.,NASDAQ,NASDAQ
 VRDN,VRDN,"Viridian Therapeutics, Inc.",NASDAQ,NASDAQ
 VREX,VREX,Varex Imaging Corporation,NASDAQ,NASDAQ
 VRM,VRM,"Vroom, Inc.",NASDAQ,NASDAQ
-VRNS,VRNS,"Varonis Systems, Inc.",NASDAQ,NASDAQ
 VRRM,VRRM,Verra Mobility Corporation,NASDAQ,NASDAQ
 VRSA,VRSA,Versa Bancorp,NASDAQ,NASDAQ
 VRSK,VRSK,"Verisk Analytics, Inc.",NASDAQ,NASDAQ
@@ -3764,7 +3761,7 @@ AVY,AVY,Avery Dennison Corporation,NYSE,NYSE
 AWF,AWF,Alliancebernstein Global High Income Fund,NYSE,NYSE
 AWI,AWI,Armstrong World Industries Inc,NYSE,NYSE
 AWK,AWK,"American Water Works Company, Inc.",NYSE,NYSE
-AWP,AWP,abrdn Global Premier Properties Fund Common Shar,NYSE,NYSE
+AWP,AWP,Aberdeen World Property Fund Common Shares of Be,NYSE,NYSE
 AWR,AWR,American States Water Company,NYSE,NYSE
 AWX,AWX,Avalon Holdings Corporation,NYSE American,NYSE American
 AX,AX,"Axos Financial, Inc.",NYSE,NYSE
@@ -4101,7 +4098,6 @@ COTY,COTY,Coty Inc.,NYSE,NYSE
 COUR,COUR,"Coursera, Inc.",NYSE,NYSE
 CP,CP,Canadian Pacific Kansas City Limited Common Shar,NYSE,NYSE
 CPA,CPA,"Copa Holdings, S.A.",NYSE,NYSE
-CPAC,CPAC,Cementos Pacasmayo S.A.A. American Depositary Sh,NYSE,NYSE
 CPAY,CPAY,"Corpay, Inc.",NYSE,NYSE
 CPF,CPF,Central Pacific Financial Corp New,NYSE,NYSE
 CPHI,CPHI,"China Pharma Holdings, Inc.",NYSE American,NYSE American
@@ -4819,6 +4815,7 @@ KB,KB,KB Financial Group Inc,NYSE,NYSE
 KBDC,KBDC,"Kayne Anderson BDC, Inc.",NYSE,NYSE
 KBH,KBH,KB Home,NYSE,NYSE
 KBR,KBR,"KBR, Inc.",NYSE,NYSE
+KBR.V,KBR-V,"KBR, Inc. Common Stock When-Issued",NYSE,NYSE
 KD,KD,"Kyndryl Holdings, Inc.",NYSE,NYSE
 KEN,KEN,Kenon Holdings Ltd.,NYSE,NYSE
 KEP,KEP,Korea Electric Power Corporation,NYSE,NYSE
@@ -5869,6 +5866,7 @@ TXT,TXT,Textron Inc.,NYSE,NYSE
 TY,TY,Tri Continental Corporation,NYSE,NYSE
 TYG,TYG,Tortoise Energy Infrastructure Corporation,NYSE,NYSE
 TYL,TYL,"Tyler Technologies, Inc.",NYSE,NYSE
+TZIC.V,TZIC-V,"Trinzic, Inc. Common Stock When-Issued",NYSE,NYSE
 U,U,Unity Software Inc.,NYSE,NYSE
 UA,UA,"Under Armour, Inc.",NYSE,NYSE
 UAA,UAA,"Under Armour, Inc.",NYSE,NYSE
