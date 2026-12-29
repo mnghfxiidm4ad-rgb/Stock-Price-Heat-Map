@@ -1,0 +1,48 @@
+{
+  "market": "US",
+  "date": "2026-12-28",
+  "indices": {
+    "primary": {
+      "name": "S&P 500",
+      "close": "7,418.97",
+      "change": "-0.16%"
+    },
+    "secondary": {
+      "name": "NASDAQ",
+      "close": "25,090.63",
+      "change": "-0.38%"
+    },
+    "tertiary": {
+      "name": "NYダウ",
+      "close": "50,481.92",
+      "change": "-0.11%"
+    },
+    "sub": {
+      "name": "米10年債利回り",
+      "value": "5.04%",
+      "change": "+0.01"
+    }
+  },
+  "top_sectors": [
+    "エネルギー",
+    "生活必需品"
+  ],
+  "bottom_sectors": [
+    "コミュニケーション・サービス",
+    "一般消費財"
+  ],
+  "news_bullets": [
+    "海外メディアは「The ‘Dogs of the Dow’ have lagged the S&P 500 for years. This blue-chip strategy does better」と伝えた。",
+    "海外メディアは「S&P 500 Forecast: AI Earnings Fuel Recovery Despite High Yields」と伝えた。",
+    "海外メディアは「Stock Market Today: S&P 500 SPX (7,393) 7,500 Target, Nasdaq IXIC -0.9%, Dow DJI -0.3% on China Chip Curbs」と伝えた。",
+    "S&P 500は前日比-0.16%の7,418.97で下落して取引を終えた。"
+  ],
+  "source_urls": [
+    "https://news.google.com/rss/articles/CBMizAFBVV95cUxOMkZNeVlHaXVTZ0dnSjFJYzExTDYxVWxkUGRjR3otVFJBWTNUdURuVllGcl9QclYyQURRUHU4cUpEWXZvZGtObHZfblFLNG1DUnRkZVdCdkZFaUFoMllWbEZ0dndVR2tMdWQyWkYyUUFiT2l5Zzdnczhtc1poV2Z0djdnSGFIcU10YnZYNzhwREpidjBuUjMxejA2dmRZSzY2NHdLX1pWN0JVOEgzVnkweXBVTXQ5bl95cVRfUVlTTURFMDNCb0VDWkxpcmk?oc=5",
+    "https://news.google.com/rss/articles/CBMisgFBVV95cUxQT0VtMVdsdFNxWFhBNU9WZjNYbGNINlNNQUtmeEd6TldHMEJTV3ZtUFB1MjRkT1NteXFiR2lMN0hxQ1B5eHR0TEF4QUlTNy01WmJ5SVhmdkFTT3FmZEhuZERMbWo2WEFVNTdGcWhYdGlrV1RpZzd6Y0hFcVRETUtKRVNnZVlFbkE0cGpLRlVCRWJsWUlzdlRlcGx4RzI3a3llSVJUdC1RWU83ZjhRT2NWdXV3?oc=5",
+    "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZ25wb2tENjRHeHluY2haVVlUSVVjWjhFNzJhWTRHQWlfbzFWTjlRVUVudkNNcG1KUjhSMTVRck1iamZ1QnlFUmFhaUwtOWFqMkI5eHdaV1JnT3FiVDlKUTE3TFVCaUtlZmF1WXJBZ1Jra2EwUlJmNC16RzgtOFJ4MHl5QVFkd0NqWl9NMlpab2FPLTJ1ZnJVWFRraGhBQnVQMmxfaXFsV0RmMlFiZU5STzNKaGNDb2tObDA0QjMwbXI?oc=5"
+  ],
+  "generated_at": "2026-12-29T03:05:25+00:00",
+  "mode": "daily",
+  "trading_day": true
+}
