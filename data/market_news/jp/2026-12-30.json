@@ -1,0 +1,43 @@
+{
+  "market": "JP",
+  "date": "2026-12-30",
+  "indices": {
+    "primary": {
+      "name": "日経平均",
+      "close": "61,060.46",
+      "change": "+0.50%"
+    },
+    "secondary": {
+      "name": "TOPIX（ETF）",
+      "close": "419.30",
+      "change": "+0.43%"
+    },
+    "sub": {
+      "name": "ドル/円 (USD/JPY)",
+      "value": "162.32",
+      "change": "-0.26"
+    }
+  },
+  "top_sectors": [
+    "情報通信・サービスその他",
+    "自動車・輸送機"
+  ],
+  "bottom_sectors": [
+    "エネルギー資源",
+    "機械"
+  ],
+  "news_bullets": [
+    "半導体フォーカス 日本株（ネットリターン）ＥＴＮ[163A]：上場ETNに係る信託財産状況報告書の開示について 2026年12月30日(適時開示) ：日経会社情報DIGITAL。",
+    "東証前引け 日経平均は続伸 出遅れ銘柄に物色、AI半導体は重荷。",
+    "東証、午前終値５万８９５６円 半導体売り、決算様子見も。",
+    "日経平均は前日比+0.50%の61,060.46円で上昇して取引を終えた。"
+  ],
+  "source_urls": [
+    "https://news.google.com/rss/articles/CBMiakFVX3lxTE9DWVVpSGlJX0xhRnhqcU44SFNockUwaFdjS3JWRkxKQlNFY0w3R2RWYzJjRDEtN1VqRERaZUxXTnBxeHI4QThKa1VNNHhuSDJBRk1BT05vbF9TNmN6ZnVvcWVIUVV6Rk9yQ1E?oc=5",
+    "https://news.google.com/rss/articles/CBMibEFVX3lxTE1sTnB0Y0xTTW9qMEVRUVQ4bE5CRFAzU1pjamQ1X3V1eWtxVXBPT2FmQlpTWTBrZjZJMGk4MU5fLWtCSjhUR1M4aW9aSE5uZ0ZZS2JDSVBjdGJ1dmQtUHlUbE5XbnBQampxRk9Yag?oc=5",
+    "https://news.google.com/rss/articles/CBMib0FVX3lxTE04X0NzUTdERmNWMUdWZGhITV9XMzJQbFluekFHNWNvY0tMQUczMDJ0R1BxZEExMUplY29wem9HNTJ3RnRIN01uNVNoS05abkxyakpfX2tYTkQ3R0lwOW5ZblIxV29nSXItZ1JsRktyVQ?oc=5"
+  ],
+  "generated_at": "2026-12-30T14:50:12+00:00",
+  "mode": "daily",
+  "trading_day": true
+}
