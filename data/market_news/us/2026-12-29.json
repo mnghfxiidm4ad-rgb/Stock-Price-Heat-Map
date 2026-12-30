@@ -1,0 +1,42 @@
+{
+  "market": "US",
+  "date": "2026-12-29",
+  "indices": {
+    "primary": {
+      "name": "S&P 500",
+      "close": "7,393.40",
+      "change": "-0.34%"
+    },
+    "secondary": {
+      "name": "NASDAQ",
+      "close": "24,936.33",
+      "change": "-0.61%"
+    },
+    "tertiary": {
+      "name": "NYダウ",
+      "close": "50,455.94",
+      "change": "-0.05%"
+    },
+    "sub": {
+      "name": "米10年債利回り",
+      "value": "5.06%",
+      "change": "+0.03"
+    }
+  },
+  "top_sectors": [],
+  "bottom_sectors": [],
+  "news_bullets": [
+    "海外メディアは「Stock market today: Dow, S&P 500, Nasdaq decline as Micron leads chip stocks lower, Treasury yields rise」と伝えた。",
+    "海外メディアは「Wall Street clôture en baisse : Nasdaq -0,61 %, S&P 500 -0,34 %, Dow Jones -0,05 %」と伝えた。",
+    "海外メディアは「Stock Market Today: S&P 500 SPX (7,419) 7,556 Target, Nasdaq IXIC -0.4%, Dow DJI -0.1% on 5.1% 10-Year Yield」と伝えた。",
+    "S&P 500は前日比-0.34%の7,393.40で下落して取引を終えた。"
+  ],
+  "source_urls": [
+    "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-29-dow-sp-500-nasdaq-123917494.html",
+    "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB2eTkyTU84SWZlWm1Yanh0dFI5M3k0c2cyMWZvZlYwNExVNFZFZjV0NF9EOHFuUUpXZzRrMmZqdVR2RVJGck1ZR0pmdXh5OGF2cEduNEVoZFZZdEVPVFhZUmN2VQ?oc=5",
+    "https://news.google.com/rss/articles/CBMivwFBVV95cUxQdklPX2trcGtDTEwxVWd0elVUSllpa2pBOVo0SzhMSGFMSlNBUUVGVmUydXdPWWI1aVFNdklZVUVFQndjVnB5R194Q3NhU1E0WmNkcDN6aWFEVTZmamt2eWttZEhCZTVlaVFoVS1Sb3NJQVZCekNlRTI1UGg2TGUteUR5aVpkeFF4cHpKTk5sZ2xDVmF6SHZFcXZ5c2VIdFREc0ZuQ3ZhUlZfUnk5WFB6akVxRlB2V2g4Tm1xODNRNA?oc=5"
+  ],
+  "generated_at": "2026-12-30T01:25:02+00:00",
+  "mode": "daily",
+  "trading_day": true
+}
