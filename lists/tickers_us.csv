@@ -1350,6 +1350,7 @@ GLOO,GLOO,"Gloo Holdings, Inc.",NASDAQ,NASDAQ
 GLPI,GLPI,"Gaming and Leisure Properties, Inc.",NASDAQ,NASDAQ
 GLRE,GLRE,"Greenlight Reinsurance, Ltd.",NASDAQ,NASDAQ
 GLSI,GLSI,"Greenwich LifeSciences, Inc.",NASDAQ,NASDAQ
+GLTK,GLTK,GlobalTech Corporation,NASDAQ,NASDAQ
 GLUE,GLUE,"Monte Rosa Therapeutics, Inc.",NASDAQ,NASDAQ
 GLXG,GLXG,Galaxy Payroll Group Limited,NASDAQ,NASDAQ
 GLXY,GLXY,Galaxy Digital Inc.,NASDAQ,NASDAQ
@@ -2012,7 +2013,6 @@ MEVO,MEVO,M Evo Global Acquisition Corp II,NASDAQ,NASDAQ
 MF,MF,MindForge Inc.,NASDAQ,NASDAQ
 MFI,MFI,mF International Limited,NASDAQ,NASDAQ
 MFIC,MFIC,MidCap Financial Investment Corporation,NASDAQ,NASDAQ
-MFICL,MFICL,MidCap Financial Investment Corporation,NASDAQ,NASDAQ
 MFIN,MFIN,Medallion Financial Corp.,NASDAQ,NASDAQ
 MFP,MFP,"Midera Food Processing, Inc.",NASDAQ,NASDAQ
 MGEE,MGEE,MGE Energy Inc.,NASDAQ,NASDAQ
@@ -2240,7 +2240,6 @@ NRXP,NRXP,"NRX Pharmaceuticals, Inc.",NASDAQ,NASDAQ
 NSAI,NSAI,NorthStrive Acquisition Corp I.,NASDAQ,NASDAQ
 NSIT,NSIT,"Insight Enterprises, Inc.",NASDAQ,NASDAQ
 NSLR,NSLR,Neostellar Capital Corp.,NASDAQ,NASDAQ
-NSLRL,NSLRL,Neostellar Capital Corp.,NASDAQ,NASDAQ
 NSPR,NSPR,InspireMD Inc.,NASDAQ,NASDAQ
 NSSC,NSSC,"NAPCO Security Technologies, Inc.",NASDAQ,NASDAQ
 NSYS,NSYS,Nortech Systems Incorporated,NASDAQ,NASDAQ
@@ -2310,7 +2309,6 @@ OBX,OBX,"Obsidian Therapeutics, Inc.",NASDAQ,NASDAQ
 OCC,OCC,Optical Cable Corporation,NASDAQ,NASDAQ
 OCCI,OCCI,"OFS Credit Company, Inc.",NASDAQ,NASDAQ
 OCCIM,OCCIM,"OFS Credit Company, Inc.",NASDAQ,NASDAQ
-OCCIN,OCCIN,"OFS Credit Company, Inc.",NASDAQ,NASDAQ
 OCFC,OCFC,OceanFirst Financial Corp.,NASDAQ,NASDAQ
 OCG,OCG,Oriental Culture Holding LTD,NASDAQ,NASDAQ
 OCGN,OCGN,"Ocugen, Inc.",NASDAQ,NASDAQ
@@ -2720,7 +2718,6 @@ RIBB,RIBB,Ribbon Acquisition Corp,NASDAQ,NASDAQ
 RICK,RICK,"RCI Hospitality Holdings, Inc.",NASDAQ,NASDAQ
 RIGL,RIGL,"Rigel Pharmaceuticals, Inc.",NASDAQ,NASDAQ
 RILY,RILY,"BRC Group Holdings, Inc.",NASDAQ,NASDAQ
-RILYG,RILYG,"BRC Group Holdings, Inc.",NASDAQ,NASDAQ
 RILYL,RILYL,"BRC Group Holdings, Inc.",NASDAQ,NASDAQ
 RILYP,RILYP,"BRC Group Holdings, Inc.",NASDAQ,NASDAQ
 RILYT,RILYT,"BRC Group Holdings, Inc.",NASDAQ,NASDAQ
@@ -4909,7 +4906,6 @@ LNG,LNG,"Cheniere Energy, Inc.",NYSE,NYSE
 LNN,LNN,Lindsay Corporation,NYSE,NYSE
 LOAR,LOAR,Loar Holdings Inc.,NYSE,NYSE
 LOB,LOB,"Live Oak Bancshares, Inc.",NYSE,NYSE
-LOCL,LOCL,Local Bounti Corporation,NYSE,NYSE
 LODE,LODE,Comstock Inc.,NYSE American,NYSE American
 LOMA,LOMA,Loma Negra Compania Industrial Argentina Socieda,NYSE,NYSE
 LOW,LOW,"Lowe's Companies, Inc.",NYSE,NYSE
@@ -5571,7 +5567,6 @@ SBS,SBS,Companhia de saneamento Basico Do Estado De Sao ,NYSE,NYSE
 SBSI,SBSI,"Southside Bancshares, Inc.",NYSE,NYSE
 SBSW,SBSW,D/B/A Sibanye-Stillwater Limited ADS,NYSE,NYSE
 SBXE,SBXE,SilverBox Corp V,NYSE,NYSE
-SCCD,SCCD,Sachem Capital Corp. 6.00% Notes due 2026,NYSE American,NYSE American
 SCCE,SCCE,Sachem Capital Corp. 6.00% Notes due 2027,NYSE American,NYSE American
 SCCF,SCCF,Sachem Capital Corp. 7.125% Notes due 2027,NYSE American,NYSE American
 SCCG,SCCG,Sachem Capital Corp. 8.00% Notes due 2027,NYSE American,NYSE American
